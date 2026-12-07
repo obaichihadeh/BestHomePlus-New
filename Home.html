@@ -23,6 +23,7 @@
     href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
     rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cairo">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap">
 
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
@@ -54,7 +55,15 @@
         <ul>
           <li><a class="nav-link scrollto active" href="#hero">HomePage</a></li>
           <li><a class="nav-link scrollto" href="#about">About Us</a></li>
-          <li><a class="nav-link scrollto" href="#services">Our Services</a></li>
+          <!-- <li><a class="nav-link scrollto" href="#services">Our Services</a></li> -->
+          <li class="dropdown">
+            <a href="#services"><i class="bi bi-gear"></i><span style="margin-left: 5px;">Our Services</span></a>
+            <ul class="dd-box-shadow">
+              <li><a href="GetOffer"><iconify-icon icon="emojione-v1:label" width="1.2em"
+                    height="1.2em"></iconify-icon> Get
+                  Offer</a></li>
+            </ul>
+          </li>
           <li><a class="nav-link scrollto" href="#portfolio">Gallery</a></li>
           <!-- <li><a class="nav-link scrollto" href="#pricing">Pricing</a></li> -->
           <li><a class="nav-link scrollto" href="#brand">Our Brand</a></li>
@@ -62,8 +71,10 @@
           <li class="dropdown">
             <a href=""><i class="bi bi-translate"></i><span style="margin-left: 5px;">Language</span></a>
             <ul class="dd-box-shadow">
-              <li><a href="#"><iconify-icon icon="emojione-v1:flag-for-united-states"></iconify-icon> English</a></li>
-              <li><a href="Ar/Home"><iconify-icon icon="emojione-v1:flag-for-united-arab-emirates"></iconify-icon>
+              <li><a href="#"><iconify-icon icon="emojione-v1:flag-for-united-states" width="1.2em"
+                    height="1.2em"></iconify-icon> English</a></li>
+              <li><a href="Ar/Home"><iconify-icon icon="emojione-v1:flag-for-united-arab-emirates" width="1.2em"
+                    height="1.2em"></iconify-icon>
                   العربية</a></li>
             </ul>
           </li>
@@ -74,7 +85,6 @@
         </ul>
         <i class="bi bi-list mobile-nav-toggle"></i>
       </nav><!-- .navbar -->
-
 
     </div>
   </header><!-- End Header -->
@@ -132,26 +142,29 @@
 
         <div class="row">
           <div class="col-lg-6">
-            <img src="assets/img/about.png" class="img-fluid" alt="About Company" style="border-radius: 5px;">
+            <img src="assets/img/about.jpg" class="img-fluid" alt="About Company" style="border-radius: 5px;">
           </div>
           <div class="col-lg-6 pt-4 pt-lg-0">
             <h3>About BestHomePlus</h3>
-            <p>
-              With Roots Spanning Across Dubai, UAE, and Ontario, Canada, BestHomePlus is The Cornerstone of Elegance
-              and Innovation in The World of Home Design
+            <p style="text-align: justify;">
+              Based in Dubai, UAE, BestHomePlus Epitomizes Elegance and Innovation in Home Design and <b> Serves as a
+                Financial Affairs Agent For Luxewd, Leveraging Deep Market Understanding To Manage Luxewd’s Financial
+                Strategies Effectively</b>, Ensuring Alignment With Luxury Market Dynamics and Fostering Growth in The
+              High-End Sector
             </p>
             <div class="row">
               <div class="col-md-6">
                 <i class="bi bi-compass"></i>
                 <h4>Discover BestHomePlus</h4>
-                <p style="text-align: justify;">Welcome To BestHomePlus, The Essence of Luxury Home Design. From The UAE
-                  To Canada, We Redefine Living With Exquisite Craftsmanship. Trust BestHomePlus To Transform Your House
-                  Into Your Dream Home</p>
+                <p style="text-align: justify;">Welcome To BestHomePlus, The Essence of Luxury Home Design in The UAE.
+                  With Exquisite Craftsmanship, We Redefine Living By Transforming Your House Into Your Dream Home.
+                  Trust BestHomePlus For Unparalleled Elegance in Every Detail</p>
               </div>
               <div class="col-md-6">
                 <i class="bi bi-bullseye"></i>
                 <h4>Mission Statement</h4>
-                <p>At BestHomePlus, We Firmly Believe That The Credibility of Our Work Serves as The Bedrock of Our
+                <p style="text-align: justify;">At BestHomePlus, We Firmly Believe That The Credibility of Our Work
+                  Serves as The Bedrock of Our
                   Success and The Foundation For Forging Enduring Connections With Our Valued Customers</p>
               </div>
             </div>
@@ -234,7 +247,8 @@
               <div class="icon">
                 <i class="fas fa-couch"></i>
               </div>
-              <h4><a href="#">Fit-Outs Residential</a></h4>
+              <h4><a href="" data-bs-toggle="modal" data-bs-target="#service-1">Fit-Outs Residential <i
+                    class="fa-solid fa-video"></i></a></h4>
               <!-- <p>Transform Your <b>Villa</b> or <b>Apartment</b> Into a Dream Living Space With Our Personalized Design
                 and Build
                 Services. We Create Custom Interiors That Reflect Your Unique Style and Needs</p> -->
@@ -249,12 +263,31 @@
             </div>
           </div>
 
+          <div class="modal" id="service-1">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Fit-Outs Residential</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="assets/video/Fit-Out Residential.mp4" type="video/mp4">
+                    <source src="assets/video/Fit-Out Residential.ogg" type="video/ogg">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="col-lg-6 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="200">
             <div class="icon-box iconbox-yellow">
               <div class="icon">
                 <i class="fas fa-building"></i>
               </div>
-              <h4><a href="#">Fit-Outs Commercial</a></h4>
+              <h4><a href="#" data-bs-toggle="modal" data-bs-target="#service-2">Fit-Outs Commercial <i
+                    class="fa-solid fa-video"></i></a></h4>
               <!-- <p>We Craft Inspiring Spaces That Elevate Your Brand. From Luxurious Mansions To Vibrant
                 <b>Restaurants</b> and
                 <b>Modern Offices</b>, Our Functional and Stylish Designs Foster Productivity, Well-Being, and Success
@@ -271,12 +304,31 @@
             </div>
           </div>
 
+          <div class="modal" id="service-2">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Fit-Outs Commercial</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="assets/video/Fit-Out Commercial.mp4" type="video/mp4">
+                    <source src="assets/video/Fit-Out Commercial.ogg" type="video/ogg">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="col-lg-6 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="300">
             <div class="icon-box iconbox-red">
               <div class="icon">
                 <i class="fas fa-hammer"></i>
               </div>
-              <h4><a href="#">Renovations</a></h4>
+              <h4><a href="#" data-bs-toggle="modal" data-bs-target="#service-3">Renovations <i
+                    class="fa-solid fa-video"></i></a></h4>
               <!-- <p>Breathe New Life Into Your Existing Outdoor Space With Our Expert Design and Build Services. We Handle
                 Landscape <b>Renovations</b> and <b>Enhancements</b> With Ease, Transforming Your Vision Into Reality.
                 Whether You
@@ -293,17 +345,54 @@
             </div>
           </div>
 
+          <div class="modal" id="service-3">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Renovations</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="assets/video/Renovation.mp4" type="video/mp4">
+                    <source src="assets/video/Renovation.ogg" type="video/ogg">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="col-lg-6 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="400">
             <div class="icon-box iconbox-teal">
               <div class="icon">
                 <i class="fas fa-spa"></i>
               </div>
-              <h4><a href="#">Landscape</a></h4>
+              <h4><a href="#" data-bs-toggle="modal" data-bs-target="#service-4">Landscape <i
+                    class="fa-solid fa-video"></i></a></h4>
               <p>Imagine Stepping Into Your Own Private Sanctuary. With Our luxury Landscape Design and Build
                 Services,
                 We Transform Your Vision Into a Breathtaking Oasis, Tailored To Your Relaxation and Entertainment Needs.
                 We Create a Tranquil Escape Where You Can Unwind, Connect With Nature, and Host Unforgettable Gatherings
               </p>
+            </div>
+          </div>
+
+          <div class="modal" id="service-4">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Landscape</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="assets/video/Landscape.mp4" type="video/mp4">
+                    <source src="assets/video/Landscape.ogg" type="video/ogg">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -786,14 +875,15 @@
 
         <div class="section-title">
           <h2>Our Brand</h2>
-          <p>Unveil The Essence of BestHomePlus, Home To Luxewd and Memarco. Explore Our Values, Mission, and Unique
-            Offerings. From Luxurious Wood Designs To Comprehensive Construction Services, We Exceed Expectations in
-            Every Aspect. Join Us on a Journey of Excellence
+          <p>Unveil The Essence of Memarco, a key Part of BestHomePlus's Offerings. Explore Our Commitment To Excellence
+            Through Our Values, Mission, and Unique Services. Specializing in Luxurious Wood Designs and Comprehensive
+            Construction Services, Memarco Exceeds Expectations in Every Project. Join Us on a Journey of Architectural
+            and Design Mastery
           </p>
         </div>
 
         <div class="row">
-          <div class="col-lg-6 pt-4 pt-lg-0">
+          <!-- <div class="col-lg-6 pt-4 pt-lg-0">
             <a target="_blank" href="https://luxewd.net/">
               <h3 onMouseOver="this.style.color='#ffc51c'" onMouseOut="this.style.color='#414c64'">Luxewd</h3>
             </a>
@@ -812,8 +902,8 @@
                 <img src="assets/img/Luxewd.jpg" class="img-fluid" alt="About Company" style="border-radius: 5px;">
               </div>
             </div>
-          </div>
-          <div class="col-lg-6 pt-4 pt-lg-0">
+          </div> -->
+          <div class="col-lg-12 pt-4 pt-lg-0">
             <a target="_blank" href="https://mimar-co.com/">
               <h3 onMouseOver="this.style.color='#e46111'" onMouseOut="this.style.color='#414c64'">Mimarco</h3>
             </a>
@@ -830,7 +920,7 @@
                   Team is Here To Guide You Every Step of The Way</p>
               </div>
             </div>
-            <div class="col-lg-12">
+            <div class="col-lg-12" style="text-align: center;">
               <img src="assets/img/Mimarco.jpg" class="img-fluid" alt="About Company" style="border-radius: 5px;">
             </div>
           </div>
@@ -860,22 +950,21 @@
                   <i class="bx bx-map"></i>
                   <h3>Our Address</h3>
                   <p>WareHouse 4 , 19th Street – Industrial Zone -
-                    Nadd Al Hamar – Dubai – UAE <br>
-                    4014 Brito Street-Ottawa Ontario K1V 1W1, Canada</p>
+                    Nadd Al Hamar – Dubai – UAE <br></p>
                 </div>
               </div>
               <div class="col-md-3">
                 <div class="info-box mt-4">
                   <i class="bx bx-envelope"></i>
                   <h3>Email Us</h3>
-                  <p>Info@BestHomePlus.net<br>Contact@BestHomePlus.net</p>
+                  <p>Info@BestHomePlus.net</p>
                 </div>
               </div>
               <div class="col-md-3">
                 <div class="info-box mt-4">
                   <i class="bx bx-phone-call"></i>
                   <h3>Call Us</h3>
-                  <p>+971 566616168<br>+1 3439987552</p>
+                  <p>+971 566616168</p>
                 </div>
               </div>
             </div>
@@ -921,7 +1010,6 @@
           <div class="col-lg-3 col-md-6 footer-contact">
             <h3>BestHomePlus</h3>
             <p>
-              Street-Ottawa Ontario K1V 1W1,<br> Canada<br>
               Nadd Al Hamar<br>
               Dubai – UAE<br><br>
               <strong>Phone:</strong> +971 566616168<br>

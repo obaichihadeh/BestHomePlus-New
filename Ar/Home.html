@@ -21,6 +21,7 @@
     href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
     rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cairo">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap">
 
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
@@ -52,30 +53,41 @@
         <ul>
           <li><a class="nav-link scrollto active" href="#hero">الصفحة الرئيسية</a></li>
           <li><a class="nav-link scrollto" href="#about">حول الشركة</a></li>
-          <li><a class="nav-link scrollto" href="#services">خدماتنا</a></li>
+          <li class="dropdown">
+            <a href="#services"><i class="bi bi-gear"></i><span style="margin-left: 5px;">خدماتنا</span></a>
+            <ul class="dd-box-shadow">
+              <li><a href="GetOffer">
+                  <iconify-icon icon="emojione-v1:label" width="1.2em" height="1.2em"></iconify-icon>
+                  اطلب عرض سعر
+                </a></li>
+            </ul>
+          </li>
           <li><a class="nav-link scrollto" href="#portfolio">المعرض</a></li>
-          <!-- <li><a class="nav-link scrollto" href="#pricing">Pricing</a></li> -->
           <li><a class="nav-link scrollto" href="#brand">علامتنا التجارية</a></li>
           <li><a class="nav-link scrollto" href="#contact">تواصل معنا</a></li>
           <li class="dropdown">
-            <a style="justify-content: normal;" href=""><i class="bi bi-translate"></i><span
-                style="margin-left: 5px;">اللغة</span></a>
+            <a href=""><i class="bi bi-translate"></i><span style="margin-left: 5px;">اللغة</span></a>
             <ul class="dd-box-shadow">
-              <li><a href="../Home"><iconify-icon icon="emojione-v1:flag-for-united-states"></iconify-icon> English</a>
-              </li>
-              <li><a href="#"><iconify-icon icon="emojione-v1:flag-for-united-arab-emirates"></iconify-icon> العربية</a>
-              </li>
+              <li><a href="../Home">
+                  <iconify-icon icon="emojione-v1:flag-for-united-states" width="1.2em" height="1.2em"></iconify-icon>
+                  English
+                </a></li>
+              <li><a href="#">
+                  <iconify-icon icon="emojione-v1:flag-for-united-arab-emirates" width="1.2em"
+                    height="1.2em"></iconify-icon>
+                  العربية
+                </a></li>
             </ul>
           </li>
           <li class="dropdown">
-            <a id="downloadLink" onclick="startDownload()" style="justify-content: normal;"
-              href="../assets/BH 2023 - I.pdf"><i class="bi bi-cloud-download"></i><span style="margin-left: 5px;">ملف
-                الأعمال</span></a>
+            <a id="downloadLink" onclick="startDownload()" href="../assets/BH 2023 - I.pdf">
+              <i class="bi bi-cloud-download"></i>
+              <span style="margin-left: 5px;">ملف الأعمال</span>
+            </a>
           </li>
         </ul>
         <i class="bi bi-list mobile-nav-toggle"></i>
       </nav><!-- .navbar -->
-
 
     </div>
   </header><!-- End Header -->
@@ -133,26 +145,31 @@
 
         <div class="row">
           <div class="col-lg-6 order-lg-2">
-            <img src="../assets/img/about.png" class="img-fluid" alt="صورة عن الشركة" style="border-radius: 5px;">
+            <img src="../assets/img/about.jpg" class="img-fluid" alt="صورة عن الشركة" style="border-radius: 5px;">
           </div>
           <div class="col-lg-6 pt-4 pt-lg-0">
             <h3 style="direction: rtl;">حول بيست هوم بلس</h3>
-            <p style="direction: rtl;">
-              بجذور تمتد عبر دبي في الإمارات العربية المتحدة، وأونتاريو في كندا، تعتبر بيست هوم بلس ركيزة الأناقة
-              والابتكار في عالم تصميم المنازل.
+            <p style="direction: rtl; text-align: justify;">
+              يقع مقر بيست هوم بلس في دبي، الإمارات العربية المتحدة، وهي تجسد الأناقة والابتكار في تصميم المنازل <b>
+                وتعمل
+                كوكيل للشؤون المالية لشركة لوكسود، وتستفيد من الفهم العميق للسوق لإدارة استراتيجيات لوكسود المالية
+                بفعالية</b>، مما يضمن التوافق مع ديناميكيات السوق الفاخرة وتعزيز النمو في القطاع الراقي.
             </p>
             <div class="row">
               <div class="col-md-6">
                 <i style="display: flex; direction: rtl;" class="bi bi-compass"></i>
                 <h4 style="direction: rtl;">استكشف بيست هوم بلس</h4>
-                <p style="text-align: justify; direction: rtl;">مرحبًا بكم في بيست هوم بلس، مركز تصميم المنازل الفاخرة.
-                  من دبي إلى كندا، نعيد تعريف المعيشة بحرفية فائقة وتصاميم مبتكرة. ثق بنا لتحويل منزلك إلى قصر أحلامك.
+                <p style="text-align: justify; direction: rtl;">
+                  مرحبًا بكم في بيست هوم بلس، جوهر تصميم المنازل الفاخرة في دولة الإمارات العربية المتحدة. بفضل الحرفية
+                  الرائعة، نعيد تعريف الحياة من خلال تحويل منزلك إلى منزل أحلامك. ثق في بيست هوم بلس للحصول على أناقة لا
+                  مثيل لها في كل التفاصيل.
                 </p>
               </div>
               <div class="col-md-6">
                 <i style="display: flex; direction: rtl;" class="bi bi-bullseye"></i>
                 <h4 style="direction: rtl;">رسالتنا</h4>
-                <p style="direction: rtl;">في بيست هوم بلس، نؤمن بأن مصداقية عملنا تشكل أساس نجاحنا وركيزة لبناء علاقات
+                <p style="text-align: justify; direction: rtl;">في بيست هوم بلس، نؤمن بأن مصداقية عملنا تشكل أساس نجاحنا
+                  وركيزة لبناء علاقات
                   متينة مع عملائنا الكرام.</p>
               </div>
             </div>
@@ -235,7 +252,8 @@
               <div class="icon">
                 <i class="fas fa-couch"></i>
               </div>
-              <h4><a href="">التجهيزات السكنية</a></h4>
+              <h4><a href="" data-bs-toggle="modal" data-bs-target="#service-1"><i class="fa-solid fa-video"></i>
+                  التجهيزات السكنية</a></h4>
               <!-- <p>قم بتحويل <b>الفيلا</b> أو <b>الشقة الخاصة</b> بك إلى مساحة معيشة أحلامك من خلال خدمات التصميم والبناء
                 المخصصة لدينا.
                 نقوم بإنشاء تصميمات داخلية مخصصة تعكس أسلوبك واحتياجاتك الفريدة</p> -->
@@ -249,12 +267,31 @@
             </div>
           </div>
 
+          <div class="modal" id="service-1">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">التجهيزات السكنية</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="../assets/video/Fit-Out Residential.mp4" type="video/mp4">
+                    <source src="../assets/video/Fit-Out Residential.ogg" type="video/ogg">
+                    متصفحك الحالي لا يدعم تشغيل الفيديو..
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="col-lg-6 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="200">
             <div class="icon-box iconbox-yellow">
               <div class="icon">
                 <i class="fas fa-building"></i>
               </div>
-              <h4><a href="">تجهيزات تجارية</a></h4>
+              <h4><a href="" data-bs-toggle="modal" data-bs-target="#service-2"><i class="fa-solid fa-video"></i>
+                  تجهيزات تجارية</a></h4>
               <!-- <p>نصمم مساحات ملهمة ترتقي بعلامتك التجارية. من القصور الفاخرة إلى <b>المطاعم</b> النابضة بالحياة
                 <b>والمكاتب</b>
                 الحديثة، تعمل تصميماتنا العملية والأنيقة على تعزيز الإنتاجية والرفاهية والنجاح
@@ -271,12 +308,31 @@
             </div>
           </div>
 
+          <div class="modal" id="service-2">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">تجهيزات تجارية</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="../assets/video/Fit-Out Commercial.mp4" type="video/mp4">
+                    <source src="../assets/video/Fit-Out Commercial.ogg" type="video/ogg">
+                    متصفحك الحالي لا يدعم تشغيل الفيديو..
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="col-lg-6 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="300">
             <div class="icon-box iconbox-red">
               <div class="icon">
                 <i class="fas fa-hammer"></i>
               </div>
-              <h4><a href="">تجديدات وتحسينات</a></h4>
+              <h4><a href="" data-bs-toggle="modal" data-bs-target="#service-3"><i class="fa-solid fa-video"></i>
+                  تجديدات وتحسينات</a></h4>
               <!-- <p>قم ببث حياة جديدة في مساحتك الخارجية الحالية من خلال خدمات التصميم والبناء المتخصصة لدينا. نحن نتعامل
                 مع <b>تجديدات وتحسينات</b> المناظر الطبيعية بسهولة، لنحول رؤيتك إلى واقع. سواء كنت ترغب في تنشيط المناظر
                 الطبيعية المتعبة، أو ترقية الميزات الموجودة، أو إنشاء واحة خارجية عملية وجميلة، يمكننا مساعدتك</p> -->
@@ -292,16 +348,53 @@
             </div>
           </div>
 
+          <div class="modal" id="service-3">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">تجديدات وتحسينات</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="../assets/video/Renovation.mp4" type="video/mp4">
+                    <source src="../assets/video/Renovation.ogg" type="video/ogg">
+                    متصفحك الحالي لا يدعم تشغيل الفيديو..
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="col-lg-6 col-md-6 d-flex align-items-stretch mt-4" data-aos="zoom-in" data-aos-delay="400">
             <div class="icon-box iconbox-teal">
               <div class="icon">
                 <i class="fas fa-spa"></i>
               </div>
-              <h4><a href="">المناظر الطبيعية</a></h4>
+              <h4><a href="" data-bs-toggle="modal" data-bs-target="#service-4"><i class="fa-solid fa-video"></i>
+                  المناظر الطبيعية</a></h4>
               <p>تخيل الدخول إلى ملاذك الخاص. من خلال خدمات تصميم وبناء المناظر الطبيعية الفاخرة لدينا، نقوم
                 بتحويل
                 رؤيتك إلى واحة خلابة، مصممة خصيصًا لتلبية احتياجاتك من الاسترخاء والترفيه. نحن نخلق ملاذًا هادئًا حيث
                 يمكنك الاسترخاء والتواصل مع الطبيعة واستضافة تجمعات لا تُنسى</p>
+            </div>
+          </div>
+
+          <div class="modal" id="service-4">
+            <div class="modal-dialog modal-sm">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">المناظر الطبيعية</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <video width="275px" height="500px" controls muted>
+                    <source src="../assets/video/Landscape.mp4" type="video/mp4">
+                    <source src="../assets/video/Landscape.ogg" type="video/ogg">
+                    متصفحك الحالي لا يدعم تشغيل الفيديو..
+                  </video>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -779,13 +872,15 @@
 
         <div class="section-title">
           <h2>علامتنا التجارية</h2>
-          <p>كشف النقاب عن جوهر بسيت هوم بلس موطن لوكسود وميماركو. استكشف قيمنا ورسالتنا وعروضنا الفريدة. من التصاميم
-            الخشبية الفاخرة إلى خدمات البناء الشاملة، نحن نتجاوز التوقعات في كل جانب. انضم إلينا في رحلة التميز
+          <p>
+            كشف النقاب عن جوهر ميماركو، وهو جزء أساسي من عروض بيست هوم بلس. استكشف التزامنا بالتميز من خلال قيمنا
+            ورسالتنا وخدماتنا الفريدة. متخصصة في التصاميم الخشبية الفاخرة وخدمات البناء الشاملة، ميماركو تتجاوز التوقعات
+            في كل مشروع. انضم إلينا في رحلة إتقان الهندسة المعمارية والتصميم
           </p>
         </div>
 
         <div class="row">
-          <div class="col-lg-6 pt-4 pt-lg-0">
+          <!-- <div class="col-lg-6 pt-4 pt-lg-0">
             <a target="_blank" href="https://luxewd.net/">
               <h3 style="direction: rtl;" onMouseOver="this.style.color='#ffc51c'"
                 onMouseOut="this.style.color='#414c64'">لوكسود</h3>
@@ -805,8 +900,8 @@
                 <img src="../assets/img/Luxewd.jpg" class="img-fluid" alt="About Company" style="border-radius: 5px;">
               </div>
             </div>
-          </div>
-          <div class="col-lg-6 pt-4 pt-lg-0">
+          </div> -->
+          <div class="col-lg-12 pt-4 pt-lg-0">
             <a target="_blank" href="https://mimar-co.com/">
               <h3 style="direction: rtl;" onMouseOver="this.style.color='#e46111'"
                 onMouseOut="this.style.color='#414c64'">ميماركو</h3>
@@ -823,7 +918,7 @@
                   الخبرة موجود هنا لإرشادك في كل خطوة على الطريق</p>
               </div>
             </div>
-            <div class="col-lg-12">
+            <div class="col-lg-12" style="text-align: center;">
               <img src="../assets/img/Mimarco.jpg" class="img-fluid" alt="About Company" style="border-radius: 5px;">
             </div>
           </div>
@@ -853,21 +948,20 @@
                   <h3>عنواننا</h3>
                   <p>مستودع 4 شارع 19 – المنطقة الصناعية
                     نضال حمر – دبي – الإمارات العربية المتحدة<br>
-                    4014 شارع بريتو-أوتاوا، أونتاريو K1V 1W1، كندا</p>
                 </div>
               </div>
               <div class="col-md-3">
                 <div class="info-box mt-4">
                   <i class="bx bx-envelope"></i>
                   <h3>بريدنا الالكتروني</h3>
-                  <p>Info@BestHomePlus.net<br>Contact@BestHomePlus.net</p>
+                  <p>Info@BestHomePlus.net</p>
                 </div>
               </div>
               <div class="col-md-3">
                 <div class="info-box mt-4">
                   <i class="bx bx-phone-call"></i>
                   <h3>اتصل بنا</h3>
-                  <p>+971 566616168<br>+1 3439987552</p>
+                  <p>+971 566616168</p>
                 </div>
               </div>
             </div>
@@ -898,8 +992,6 @@
 
           </div>
 
-
-
         </div>
 
       </div>
@@ -917,7 +1009,6 @@
           <div class="col-lg-3 col-md-6 footer-contact" style="direction: rtl;">
             <h3>بيست هوم بلس</h3>
             <p>
-              شارع أوتاوا - أونتاريو كندا<br>
               نضال حمر<br>
               دبي – الإمارات العربية المتحدة<br><br>
               <strong>ارقام الموبايل:</strong> 00971566616168 <br>
