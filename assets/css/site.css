@@ -279,4 +279,21 @@ html[lang="ar"] .clients small { letter-spacing: 0; font-size: 12px; }
   #footer .top { grid-template-columns: 1fr; }
   #hero .tagline { letter-spacing: .25em; font-size: 9px; }
 }
+/* Downloads */
+.downloads .section-title h2, .downloads .section-title p { color: var(--paper); }
+.downloads .section-title h2 em { color: var(--gold-light); }
+.downloads .section-title p { color: var(--mint); }
+.downloads .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; max-width: 1000px; margin: 0 auto; }
+.download { display: grid; grid-template-columns: 210px 1fr; gap: 26px; align-items: center; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius); padding: 22px; }
+.download .cover img { width: 100%; display: block; box-shadow: 0 14px 30px rgba(0,0,0,.35); transition: transform .3s; }
+.download .cover:hover img { transform: translateY(-4px); }
+.download .tag { font-size: 10px; letter-spacing: .25em; text-transform: uppercase; color: var(--gold-light); font-weight: 600; }
+.download h3 { font-family: var(--serif); font-weight: 500; font-size: 28px; color: var(--paper); margin: 6px 0 8px; }
+.download p { color: var(--mint); font-size: 14px; margin-bottom: 18px; }
+.download .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.download .btn { padding: 10px 20px; }
+.download .btn--outline { color: var(--paper); border-color: rgba(255,255,255,.5); }
+@media (max-width: 991px) { .downloads .grid { grid-template-columns: 1fr; max-width: 560px; } }
+@media (max-width: 640px) { .download { grid-template-columns: 1fr; } .download .cover { max-width: 260px; } }
+
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
