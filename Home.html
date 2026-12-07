@@ -14,301 +14,202 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/css/profile.css" rel="stylesheet">
+  <link href="assets/css/site.css" rel="stylesheet">
 </head>
 
 <body>
 
   <!-- ======= Header ======= -->
-  <header class="site-header" id="top">
-    <div class="wrap">
-      <a href="#top" class="logo"><img src="assets/img/profile/logo-white.png" alt="Best Home Plus - Creative Interior Design"></a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><i class="bi bi-list"></i></button>
-      <nav class="nav" id="nav">
-        <a href="#about">About</a>
+  <header id="header">
+    <div class="container">
+      <a href="#hero" class="logo"><img src="assets/img/profile/logo-white.png" alt="Best Home Plus - Creative Interior Design"></a>
+      <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false"><i class="bi bi-list"></i></button>
+      <nav class="navbar" id="navbar">
+        <a href="#hero" class="active">Home</a>
+        <a href="#about">About Us</a>
         <a href="#services">Services</a>
-        <a href="#group">Our Group</a>
         <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="Ar/Home" lang="ar">العربية</a>
+        <a href="#group">Our Group</a>
+        <a href="#contact">Contact Us</a>
+        <div class="dropdown">
+          <a href="#" onclick="return false"><i class="bi bi-translate"></i> Language</a>
+          <ul>
+            <li><a href="#hero">English</a></li>
+            <li><a href="Ar/Home" lang="ar">العربية</a></li>
+          </ul>
+        </div>
         <a href="GetOffer" class="btn">Get Offer</a>
       </nav>
     </div>
   </header>
 
-  <!-- ======= Cover (profile page 1) ======= -->
-  <section class="hero">
-    <div class="hero__panel">
-      <span class="eyebrow">Company Profile</span>
-      <h1>Transforming spaces. <em>Creating possibilities.</em></h1>
-      <p class="intro">Interior design, turnkey fit-out, bespoke joinery and external works for residential and commercial clients across the UAE.</p>
-      <div class="hero__ctas">
-        <a href="https://wa.me/971566616168" class="btn btn--solid"><i class="bi bi-whatsapp"></i> Chat with us</a>
-        <a href="#projects" class="btn">Selected projects</a>
-      </div>
-      <div class="hero__legal">
-        <div>
-          <small>Best Home Plus Interior Decoration L.L.C</small>
-          <span class="ar-name" lang="ar" dir="rtl">بست هوم بلس لاعمال تنفيذ التصميم الداخلي ش.ذ.م.م</span>
-        </div>
-        <span class="year">2026</span>
+  <!-- ======= Hero ======= -->
+  <section id="hero" style="background-image:url('assets/img/profile/hero-the-lofts-living.jpg')">
+    <div class="container">
+      <span class="kicker">BEST HOME PLUS INTERIOR DECORATION L.L.C</span>
+      <h1>Transforming spaces.<br><em>Creating possibilities.</em></h1>
+      <p>Interior design, turnkey fit-out, bespoke joinery and external works for residential and commercial clients across the UAE.</p>
+      <div class="actions">
+        <a href="#projects" class="btn">View Our Projects</a>
+        <a href="https://wa.me/971566616168" class="btn btn--outline"><i class="bi bi-whatsapp"></i> Chat With Us</a>
       </div>
     </div>
-    <div class="hero__image">
-      <img src="assets/img/profile/hero-the-lofts-living.jpg" alt="Double-height living room with a full-height feature TV wall and cove lighting, The Lofts, Downtown Dubai">
-      <span class="tagline">TIMING · ACCURACY · CREATIVITY</span>
-    </div>
+    <span class="tagline">TIMING · ACCURACY · CREATIVITY</span>
   </section>
 
-  <main>
+  <main id="main">
 
-    <!-- ======= Welcome (page 2) ======= -->
-    <section class="split split--reverse">
-      <div class="split__text reveal">
-        <span class="eyebrow">Welcome</span>
-        <h2 class="display">One partner, from the first sketch <em>to the final finish.</em></h2>
-        <hr class="rule">
-        <p>Thank you for taking the time to get to know BestHomePlus. Since 2012 we have helped homeowners, developers and businesses in Dubai turn ideas into finished spaces, with design, costing, manufacturing and execution under one roof.</p>
-        <p>Our promise is simple: clear budgets, honest timelines and a standard of finish we are proud to sign our name to.</p>
-        <p class="welcome__sign">The BestHomePlus Team</p>
-      </div>
-      <div class="split__media">
-        <img src="assets/img/profile/welcome-living-room.jpg" alt="Bright living room with gypsum ceiling, cove lighting and cream sofas" loading="lazy">
-      </div>
-    </section>
-
-    <!-- ======= 01 About (page 3) ======= -->
-    <section id="about">
-      <div class="split">
-        <div class="split__text reveal">
-          <span class="eyebrow"><b>01</b>About BestHomePlus</span>
-          <h2 class="display">Built on experience. <em>Driven by excellence.</em></h2>
-          <hr class="rule">
+    <!-- ======= About ======= -->
+    <section id="about" class="about">
+      <div class="container row">
+        <div class="photo reveal">
+          <img src="assets/img/profile/about-living-room.jpg" alt="Open-plan living room with white sofas and floor-to-ceiling windows" loading="lazy">
+          <div class="badge"><strong>2012</strong><span>Established</span></div>
+        </div>
+        <div class="reveal">
+          <div class="section-title" style="text-align:start;margin:0 0 10px"><span class="kicker">About BestHomePlus</span></div>
+          <h3>Built on experience. <em>Driven by excellence.</em></h3>
           <p class="lead">BestHomePlus is a Dubai-licensed interior design and fit-out company delivering complete, quality-driven solutions for homes and businesses since 2012.</p>
           <p>We are backed by more than 30 years of combined group experience in costing and construction. That background shapes everything we do: projects are planned around a transparent bill of quantities, managed by an architect-led team, and built by our own trades and workshop.</p>
-          <ul class="facts">
-            <li><i>i</i><span><strong>Established 2012</strong>, Dubai, UAE</span></li>
-            <li><i>iii</i><span>Workshop &amp; offices in <strong>Nadd Al Hamar</strong></span></li>
-            <li><i>ii</i><span>Commercial Licence <strong>No. 672967</strong></span></li>
-            <li><i>iv</i><span>Member, <strong>Dubai Chamber</strong></span></li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <img src="assets/img/profile/about-living-room.jpg" alt="Open-plan living room with white sofas and floor-to-ceiling windows" loading="lazy">
-        </div>
-      </div>
-      <div class="on-green">
-        <div class="wrap stats">
-          <div><span class="num">2012</span><span class="label">Year established</span></div>
-          <div><span class="num">30<sup>+</sup></span><span class="label">Years of combined group experience</span></div>
-          <div><span class="num">45<sup>+</sup></span><span class="label">Projects completed</span></div>
-          <div><span class="num"><small>AED</small>54<sup>M+</sup></span><span class="label">Delivered across our major project references</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= 02 Vision, Mission & Values (page 4) ======= -->
-    <section class="split on-green">
-      <div class="split__text reveal">
-        <span class="eyebrow"><b>02</b>Vision, Mission &amp; Values</span>
-        <h2 class="display">What guides <em>every project we take on.</em></h2>
-        <div class="vm">
-          <div>
-            <h4>Our Vision</h4>
-            <p>To create inspiring spaces that combine functionality, elegance and innovation.</p>
-          </div>
-          <div>
-            <h4>Our Mission</h4>
-            <p>To deliver exceptional spaces through quality, transparency and professional execution.</p>
-          </div>
-        </div>
-        <ul class="values">
-          <li><i>i.</i><h4>Quality</h4><p>Finishes we inspect, measure and sign off ourselves.</p></li>
-          <li><i>ii.</i><h4>Integrity</h4><p>Open costing and honest advice at every stage.</p></li>
-          <li><i>iii.</i><h4>Innovation</h4><p>New materials and smarter details that last.</p></li>
-          <li><i>iv.</i><h4>Commitment</h4><p>Timelines planned carefully and kept.</p></li>
-          <li><i>v.</i><h4>Trust</h4><p>Long-term relationships, long after handover.</p></li>
-        </ul>
-      </div>
-      <div class="split__media">
-        <img src="assets/img/profile/values-living-room.jpg" alt="Living room with a grey velvet sofa and framed artwork" loading="lazy">
-      </div>
-    </section>
-
-    <!-- ======= 03 The BestHomePlus Group (page 5) ======= -->
-    <section class="section" id="group">
-      <div class="wrap">
-        <div class="head-row reveal">
-          <div>
-            <span class="eyebrow"><b>03</b>The BestHomePlus Group</span>
-            <h2 class="display">One group. <em>Three disciplines.</em></h2>
-          </div>
-          <p>Interiors, joinery and exteriors are usually split between three different contractors. Within our group they are planned together, priced together and delivered by people who work side by side.</p>
-        </div>
-        <div class="cards-3">
-          <article class="card reveal">
-            <div class="figure">
-              <img src="assets/img/profile/group-besthomeplus.jpg" alt="Open-plan living room and kitchen fitted out by BestHomePlus" loading="lazy">
-              <span class="card__logo"><img src="assets/img/logo.png" alt="BestHomePlus logo"></span>
-            </div>
-            <div class="card__body">
-              <span class="eyebrow">Design &amp; Fit-Out</span>
-              <h3>BestHomePlus</h3>
-              <p>Interior design, space planning, decoration and turnkey fit-out for residential and commercial spaces, managed by an architect-led team with a costing background.</p>
-            </div>
-          </article>
-          <article class="card reveal">
-            <div class="figure">
-              <img src="assets/img/profile/group-luxewd-joinery.jpg" alt="LUXEWD craftsman working on joinery in the workshop" loading="lazy">
-              <span class="card__logo"><img src="assets/img/profile/logo-luxewd.png" alt="LUXEWD Joinery logo"></span>
-            </div>
-            <div class="card__body">
-              <span class="eyebrow">In-House Joinery</span>
-              <h3>LUXEWD Joinery</h3>
-              <p>Our joinery workshop crafts kitchens, wardrobes, walk-in closets, doors, panelling and bespoke furniture, giving us direct control over quality and lead times.</p>
-            </div>
-          </article>
-          <article class="card reveal">
-            <div class="figure">
-              <img src="assets/img/profile/group-mimarco.jpg" alt="Villa garden with swimming pool and landscaping by Mimarco" loading="lazy">
-              <span class="card__logo"><img src="assets/img/profile/logo-mimarco.png" alt="Mimarco Exteriors logo"></span>
-            </div>
-            <div class="card__body">
-              <span class="eyebrow">External Works · Since 1998</span>
-              <h3>Mimarco</h3>
-              <p>Natural stone and GRC facades, landscape and hardscape, pergolas and outdoor living, backed by its own stone and GRC production facilities.</p>
-            </div>
-          </article>
-        </div>
-        <p class="motto"><span>One contract</span>·<span>One team</span>·<span>One point of responsibility</span></p>
-      </div>
-    </section>
-
-    <!-- ======= 04 What We Do (page 6) ======= -->
-    <section id="services">
-      <div class="wrap reveal" style="padding:20px 0 50px">
-        <span class="eyebrow"><b>04</b>What We Do</span>
-      </div>
-      <div class="sectors">
-        <div class="sector">
-          <div class="figure">
-            <img src="assets/img/profile/residential.jpg" alt="Modern kitchen with a dark marble island" loading="lazy">
-            <h3>Residential</h3>
-          </div>
-          <div class="sector__body">
+          <div class="icon-boxes">
             <div>
-              <p class="lead">Homes designed around the way you live, finished to last.</p>
-              <p class="featured">Featured: <strong>The Lofts · Meadows Villa · Barari Villa</strong></p>
+              <i class="bi bi-compass"></i>
+              <h4>Our Vision</h4>
+              <p>To create inspiring spaces that combine functionality, elegance and innovation.</p>
             </div>
-            <ul class="numbered">
-              <li><i>i</i>Villas &amp; mansions</li>
-              <li><i>ii</i>Apartments &amp; penthouses</li>
-              <li><i>iii</i>Townhouses</li>
-              <li><i>iv</i>Renovations &amp; extensions</li>
-            </ul>
-          </div>
-        </div>
-        <div class="sector on-paper">
-          <div class="figure">
-            <img src="assets/img/profile/commercial.jpg" alt="Open-plan office with workstations and linear lighting" loading="lazy">
-            <h3>Commercial</h3>
-          </div>
-          <div class="sector__body">
             <div>
-              <p class="lead">Spaces that work hard for your brand, your team and your guests.</p>
-              <p class="featured">Featured: <strong>Harbor Real Estate · Nammos · Nail it</strong></p>
+              <i class="bi bi-bullseye"></i>
+              <h4>Our Mission</h4>
+              <p>To deliver exceptional spaces through quality, transparency and professional execution.</p>
             </div>
-            <ul class="numbered">
-              <li><i>i</i>Offices &amp; corporate HQs</li>
-              <li><i>ii</i>Retail &amp; showrooms</li>
-              <li><i>iii</i>Restaurants &amp; F&amp;B</li>
-              <li><i>iv</i>Hospitality &amp; wellness</li>
-            </ul>
+          </div>
+          <div class="facts">
+            <span><i class="bi bi-patch-check"></i>Commercial Licence <strong>No. 672967</strong></span>
+            <span><i class="bi bi-building"></i>Member, <strong>Dubai Chamber</strong></span>
+            <span><i class="bi bi-geo-alt"></i>Workshop &amp; offices in <strong>Nadd Al Hamar</strong></span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======= Scope of Services (page 7) ======= -->
-    <section class="section--tight">
-      <div class="photo-strip">
-        <div class="figure"><img src="assets/img/profile/scope-design-drawings.jpg" alt="Architect drawing floor plans" loading="lazy"></div>
-        <div class="figure"><img src="assets/img/profile/scope-material-boards.jpg" alt="Material samples of wood, stone and laminate" loading="lazy"></div>
-        <div class="figure"><img src="assets/img/profile/scope-site-works.jpg" alt="BestHomePlus team working on site" loading="lazy"></div>
-        <div class="figure"><img src="assets/img/profile/scope-fit-out-dining.jpg" alt="Dining room during fit-out" loading="lazy"></div>
-      </div>
-      <div class="wrap" style="padding-top:80px">
-        <div class="head-row reveal">
-          <div>
-            <span class="eyebrow">Scope of Services</span>
-            <h2 class="display">One complete scope, <em>for every sector.</em></h2>
-          </div>
-          <p>Whether it is a family villa or a corporate headquarters, every project can draw on the same five capabilities. Engage us for a single package or hand us the whole project from concept to keys.</p>
-        </div>
-        <ol class="scope reveal" style="padding:0;list-style:none">
-          <li><span class="n">01</span><h4>Design &amp; Space Planning</h4><p>Concept, layouts, 3D visuals, material boards and detailed drawings.</p></li>
-          <li><span class="n">02</span><h4>Interior Decoration &amp; Styling</h4><p>Furniture, lighting, curtains, art and accessories that complete the space.</p></li>
-          <li><span class="n">03</span><h4>Full Fit-Out</h4><p>Civil works, MEP coordination, ceilings, flooring, painting, joinery and finishing.</p></li>
-          <li><span class="n">04</span><h4>Renovation &amp; Refurbishment</h4><p>Upgrades, re-planning and extensions for homes and occupied premises.</p></li>
-          <li><span class="n">05</span><h4>Maintenance &amp; After-Sales</h4><p>Scheduled maintenance and responsive support after handover.</p></li>
-        </ol>
+    <!-- ======= Counts ======= -->
+    <section class="counts bg-green">
+      <div class="container grid">
+        <div><span class="num" data-count="2012" data-from="1990">2012</span><span class="label">Year Established</span></div>
+        <div><span class="num"><span data-count="30">30</span><small>+</small></span><span class="label">Years of Combined Group Experience</span></div>
+        <div><span class="num"><span data-count="45">45</span><small>+</small></span><span class="label">Projects Completed</span></div>
+        <div><span class="num"><small>AED </small><span data-count="54">54</span><small>M+</small></span><span class="label">Delivered Across Major Projects</span></div>
       </div>
     </section>
 
-    <!-- ======= 05 Renovation & Refurbishment (page 8) ======= -->
-    <section class="reno" id="renovation">
-      <div class="reno__text reveal">
-        <span class="eyebrow"><b>05</b>Renovation &amp; Refurbishment</span>
-        <h2 class="display">We don't just design spaces. <em>We build them.</em></h2>
-        <hr class="rule">
-        <p>Many of our projects start with an existing space: a tired office, a restaurant between seasons, a villa that no longer fits the family. Our own site teams strip out, rebuild and refinish, so the quality you see in the design is the quality you get on site.</p>
-        <div class="callout">
-          <h4>Working around you</h4>
-          <p>Night shifts and phased works let occupied offices, restaurants and hotels keep running while we renovate.</p>
+    <!-- ======= Services ======= -->
+    <section id="services" class="services bg-cream">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="kicker">What We Do</span>
+          <h2>One complete scope, <em>for every sector.</em></h2>
+          <p>Whether it is a family villa or a corporate headquarters, every project can draw on the same capabilities. Engage us for a single package or hand us the whole project from concept to keys.</p>
         </div>
-        <span class="eyebrow">Our In-House Trades</span>
-        <ul class="dash-list">
-          <li>Carpentry &amp; joinery</li>
-          <li>Gypsum &amp; ceilings</li>
-          <li>Painting &amp; finishes</li>
-          <li>Floor &amp; wall tiling</li>
-          <li>Stone &amp; wall cladding</li>
-          <li>Sanitary &amp; plumbing</li>
-          <li>Electrical fittings</li>
-          <li>Maintenance</li>
-        </ul>
-      </div>
-      <div class="reno__photos">
-        <div class="figure"><img src="assets/img/profile/renovation-wall-finishing.jpg" alt="Technician finishing a wall" loading="lazy"><span class="caption">Wall finishing</span></div>
-        <div class="figure"><img src="assets/img/profile/renovation-decoration-nammos.jpg" alt="Team decorating the terrace at Nammos" loading="lazy"><span class="caption">Decoration · Nammos</span></div>
-        <div class="figure"><img src="assets/img/profile/renovation-stone-works-anassa.jpg" alt="Natural stone wall at Anassa" loading="lazy"><span class="caption">Stone works · Anassa</span></div>
+        <div class="grid">
+          <article class="service reveal">
+            <div class="img"><img src="assets/img/profile/residential.jpg" alt="Modern kitchen with a dark marble island" loading="lazy"></div>
+            <div class="body"><span class="icon"><i class="bi bi-house-door"></i></span>
+              <h3>Residential Fit-Out</h3>
+              <p>Homes designed around the way you live, finished to last.</p>
+              <ul><li>Villas &amp; mansions</li><li>Apartments &amp; penthouses</li><li>Townhouses</li></ul>
+              <a href="assets/video/Fit-Out%20Residential.mp4" class="more glightbox" data-type="video"><i class="bi bi-play-circle"></i> Watch video</a>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="img"><img src="assets/img/profile/commercial.jpg" alt="Open-plan office with workstations and linear lighting" loading="lazy"></div>
+            <div class="body"><span class="icon"><i class="bi bi-buildings"></i></span>
+              <h3>Commercial Fit-Out</h3>
+              <p>Spaces that work hard for your brand, your team and your guests.</p>
+              <ul><li>Offices &amp; corporate HQs</li><li>Retail &amp; showrooms</li><li>Restaurants, F&amp;B, hospitality &amp; wellness</li></ul>
+              <a href="assets/video/Fit-Out%20Commercial.mp4" class="more glightbox" data-type="video"><i class="bi bi-play-circle"></i> Watch video</a>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="img"><img src="assets/img/profile/scope-site-works.jpg" alt="BestHomePlus team renovating a villa" loading="lazy"></div>
+            <div class="body"><span class="icon"><i class="bi bi-hammer"></i></span>
+              <h3>Renovation &amp; Refurbishment</h3>
+              <p>Upgrades, re-planning and extensions for homes and occupied premises. Night shifts and phased works let offices, restaurants and hotels keep running while we renovate.</p>
+              <ul><li>Maintenance &amp; after-sales support</li></ul>
+              <a href="assets/video/Renovation.mp4" class="more glightbox" data-type="video"><i class="bi bi-play-circle"></i> Watch video</a>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="img"><img src="assets/img/profile/scope-design-drawings.jpg" alt="Architect drawing floor plans" loading="lazy"></div>
+            <div class="body"><span class="icon"><i class="bi bi-rulers"></i></span>
+              <h3>Design &amp; Space Planning</h3>
+              <p>Concept, layouts, 3D visuals, material boards and detailed drawings, plus the furniture, lighting, curtains, art and accessories that complete the space.</p>
+              <ul><li>Interior decoration &amp; styling</li></ul>
+              <a href="GetOffer" class="more"><i class="bi bi-arrow-right-circle"></i> Get an offer</a>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="img"><img src="assets/img/profile/joinery-kitchen.jpg" alt="White classic kitchen made in the LUXEWD workshop" loading="lazy"></div>
+            <div class="body"><span class="icon"><i class="bi bi-bounding-box"></i></span>
+              <h3>Bespoke Joinery</h3>
+              <p>Our LUXEWD workshop crafts kitchens, wardrobes, walk-in closets, doors, panelling and bespoke furniture, giving us direct control over quality and lead times.</p>
+              <ul><li>Vanity units, TV units &amp; feature walls</li></ul>
+              <a href="#group" class="more"><i class="bi bi-arrow-right-circle"></i> About LUXEWD</a>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="img"><img src="assets/img/profile/mimarco-pool-landscape-meadows.jpg" alt="Villa pool and landscape in the Meadows by Mimarco" loading="lazy"></div>
+            <div class="body"><span class="icon"><i class="bi bi-tree"></i></span>
+              <h3>External Works &amp; Landscape</h3>
+              <p>Through Mimarco: natural stone and GRC facades, landscape and hardscape, pergolas and outdoor living, held to the same standard as your interiors.</p>
+              <ul><li>Swimming pool surrounds &amp; garden lighting</li></ul>
+              <a href="assets/video/Landscape.mp4" class="more glightbox" data-type="video"><i class="bi bi-play-circle"></i> Watch video</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ======= 06 Our Delivery Approach (page 9) ======= -->
-    <section class="section on-paper" id="approach">
-      <div class="wrap">
-        <div class="head-row reveal">
-          <div>
-            <span class="eyebrow"><b>06</b>Our Delivery Approach</span>
-            <h2 class="display">From concept <em>to completion.</em></h2>
-          </div>
+    <!-- ======= CTA ======= -->
+    <section class="cta" style="background-image:url('assets/img/profile/projects-nammos-terrace.jpg')">
+      <div class="container reveal">
+        <h3>Let's build something <em>exceptional.</em></h3>
+        <p>Clear budgets, honest timelines and a standard of finish we are proud to sign our name to.</p>
+        <div class="actions">
+          <a href="tel:+971566616168" class="btn"><i class="bi bi-telephone"></i> Call Us</a>
+          <a href="https://wa.me/971566616168" class="btn btn--outline"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Why Choose Us + Process ======= -->
+    <section id="why-us" class="why">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="kicker">Why Choose Us</span>
+          <h2>One partner. <em>Complete solutions.</em></h2>
+          <p>From the first design concept to the final finishing touch, we bring every stage of your project together.</p>
+        </div>
+        <div class="grid">
+          <div class="item reveal"><i class="bi bi-bullseye"></i><h4>Single point of responsibility</h4><p>One contract and one accountable team for design, build and joinery, with no gaps between contractors.</p></div>
+          <div class="item reveal"><i class="bi bi-house-gear"></i><h4>In-house manufacturing</h4><p>Our LUXEWD workshop gives us direct control over joinery quality, cost and lead times.</p></div>
+          <div class="item reveal"><i class="bi bi-layout-split"></i><h4>Interior &amp; exterior expertise</h4><p>With Mimarco, one team can deliver the facade, the garden and every room inside.</p></div>
+          <div class="item reveal"><i class="bi bi-receipt"></i><h4>Cost transparency</h4><p>Itemised BOQs and costing rooted in 30+ years of group experience.</p></div>
+          <div class="item reveal"><i class="bi bi-calendar-check"></i><h4>Timeline management</h4><p>Realistic programmes, coordinated trades and regular progress updates.</p></div>
+          <div class="item reveal"><i class="bi bi-person-workspace"></i><h4>Architect-led team</h4><p>Design decisions are made by professionals who understand how buildings are built.</p></div>
+        </div>
+
+        <div class="section-title reveal" style="margin:90px auto 0">
+          <span class="kicker">Our Delivery Approach</span>
+          <h2>From concept <em>to completion.</em></h2>
           <p>Every successful project begins with a clear plan, transparent costing and carefully managed execution. Our seven-step process keeps you informed and in control at every stage.</p>
         </div>
-        <div class="budget reveal" style="background:var(--cream)">
-          <div>
-            <span class="eyebrow">Budget control, built in</span>
-            <h3>30+ years of <em>costing expertise</em></h3>
-          </div>
-          <p>Before work starts, you receive a detailed costing and bill of quantities (BOQ) covering every material, item and trade. The budget is agreed up front and tracked throughout, so there are no surprises at handover.</p>
-        </div>
-        <ol class="steps reveal" style="padding:0;list-style:none">
+        <ol class="steps reveal">
           <li><span class="dot">1</span><h4>Consultation</h4><p>Understanding your needs, brief and budget.</p></li>
           <li><span class="dot">2</span><h4>Design</h4><p>Space planning, concepts, materials and drawings.</p></li>
-          <li class="key"><span class="dot">3</span><h4>Costing &amp; BOQ</h4><p>Transparent, itemised cost planning.</p><span class="tag">Our strength</span></li>
+          <li class="key"><span class="dot">3</span><h4>Costing &amp; BOQ</h4><p>Transparent, itemised cost planning.</p></li>
           <li><span class="dot">4</span><h4>Approvals</h4><p>Authority and building permits handled for you.</p></li>
           <li><span class="dot">5</span><h4>Execution</h4><p>Our own teams and workshop bring the design to life.</p></li>
           <li><span class="dot">6</span><h4>Handover</h4><p>Quality inspection, snagging and delivery.</p></li>
@@ -317,540 +218,215 @@
       </div>
     </section>
 
-    <!-- ======= 07 Joinery Workshop · LUXEWD (pages 10-11) ======= -->
-    <section id="joinery">
-      <div class="split split--reverse">
-        <div class="split__text reveal">
-          <img src="assets/img/profile/logo-luxewd.png" alt="LUXEWD Joinery logo" class="logo-badge">
-          <span class="eyebrow"><b>07</b>In-House Production</span>
-          <h2 class="display">Crafted with precision. <em>Made in-house.</em></h2>
-          <p class="welcome__sign" style="margin:14px 0 22px">BestHomePlus Joinery Workshop, powered by LUXEWD</p>
-          <p>LUXEWD is the group's dedicated joinery division, specialising in kitchens, vanities and wardrobe design. Our craftsmen turn raw timber and boards into finished pieces, and every item is inspected before it leaves the workshop: seamless joints, aligned edges and smooth surfaces.</p>
-          <p>At Meadows Villa, for example, every cabinet and piece of carpentry was produced in-house, from walk-in closets to wall panelling.</p>
-          <span class="eyebrow" style="margin-top:16px">Our Specialities</span>
-          <ul class="dash-list">
-            <li>Custom kitchens</li>
-            <li>Wardrobes &amp; walk-in closets</li>
-            <li>Wooden doors</li>
-            <li>Wall panelling</li>
-            <li>Decorative ceilings</li>
-            <li>Bespoke furniture</li>
-            <li>Vanity units</li>
-            <li>TV units &amp; feature walls</li>
-          </ul>
+    <!-- ======= Projects (Gallery) ======= -->
+    <section id="projects" class="projects bg-cream">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="kicker">Portfolio</span>
+          <h2>Selected <em>projects.</em></h2>
+          <p>A selection of residential and commercial projects completed by BestHomePlus and its group companies across Dubai.</p>
         </div>
-        <div class="split__media figure">
-          <img src="assets/img/profile/joinery-walk-in-closet-meadows-villa.jpg" alt="White walk-in closet with glass doors, Meadows Villa" loading="lazy">
-          <span class="caption">Walk-in closet · Meadows Villa</span>
+        <div class="filters">
+          <button class="active" data-filter="all">All Projects</button>
+          <button data-filter="residential">Residential</button>
+          <button data-filter="commercial">Commercial</button>
         </div>
+        <div class="grid" id="project-grid">
+          <!-- Each card opens a photo gallery; captions use the profile's project text -->
+          <div class="project reveal" data-cat="residential">
+            <img src="assets/img/profile/project-the-lofts-1.jpg" alt="The Lofts living room with cream sofa and kitchen" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Residential · Apartment</span><h4>The Lofts</h4><span class="loc">Downtown Dubai</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-the-lofts-1.jpg" data-gallery="the-lofts" data-glightbox="title: The Lofts · Downtown Dubai; description: A complete turnkey fit-out of a double-height residence. Warm minimalism, concealed lighting and full-height joinery give the apartment a calm, gallery-like feel." aria-label="Open The Lofts gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-the-lofts-2.jpg" data-gallery="the-lofts"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-the-lofts-3.jpg" data-gallery="the-lofts"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-the-lofts-4.jpg" data-gallery="the-lofts"></a>
+          </div>
+          <div class="project reveal" data-cat="residential">
+            <img src="assets/img/profile/project-meadows-villa-1.jpg" alt="Meadows Villa formal dining room with wall mouldings" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Residential · Villa</span><h4>Meadows Villa</h4><span class="loc">The Meadows, Dubai</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-meadows-villa-1.jpg" data-gallery="meadows-villa" data-glightbox="title: Meadows Villa · The Meadows; description: A classic-contemporary villa with layered wall mouldings, polished marble and a soft silver-grey palette. All cabinetry and carpentry was made in-house, and Mimarco completed the pool deck, landscape and hardscape." aria-label="Open Meadows Villa gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-meadows-villa-2.jpg" data-gallery="meadows-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-meadows-villa-3.jpg" data-gallery="meadows-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-meadows-villa-4.jpg" data-gallery="meadows-villa"></a>
+          </div>
+          <div class="project reveal" data-cat="residential">
+            <img src="assets/img/profile/project-al-barari-villa-1.jpg" alt="Al Barari Villa entrance with marble staircase" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Residential · Villa</span><h4>Al Barari Villa</h4><span class="loc">Al Barari, Dubai</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-al-barari-villa-1.jpg" data-gallery="al-barari-villa" data-glightbox="title: Al Barari Villa · Al Barari; description: A full interior fit-out of a family villa. A double-height entrance with a marble staircase leads into bright living spaces in soft neutrals, with a white classic kitchen and bespoke shelving made in our workshop." aria-label="Open Al Barari Villa gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-al-barari-villa-2.jpg" data-gallery="al-barari-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-al-barari-villa-3.jpg" data-gallery="al-barari-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-al-barari-villa-4.jpg" data-gallery="al-barari-villa"></a>
+          </div>
+          <div class="project reveal" data-cat="residential">
+            <img src="assets/img/profile/project-motor-city-villa-1.jpg" alt="Motor City Villa family room with marble TV wall" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Residential · Villa</span><h4>Motor City Villa</h4><span class="loc">Motor City, Dubai</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-motor-city-villa-1.jpg" data-gallery="motor-city-villa" data-glightbox="title: Motor City Villa · Motor City; description: Classic elegance meets modern living. A marble TV wall with concealed lighting anchors the family room, while a white marble dining table sits beneath a crystal chandelier." aria-label="Open Motor City Villa gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-motor-city-villa-2.jpg" data-gallery="motor-city-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-motor-city-villa-3.jpg" data-gallery="motor-city-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-motor-city-villa-4.jpg" data-gallery="motor-city-villa"></a>
+          </div>
+          <div class="project reveal" data-cat="residential">
+            <img src="assets/img/profile/project-dubai-hills-villa-1.jpg" alt="Dubai Hills Villa children's room with world-map feature wall" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Residential · Villa</span><h4>Dubai Hills Villa</h4><span class="loc">Dubai Hills Estate</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-dubai-hills-villa-1.jpg" data-gallery="dubai-hills-villa" data-glightbox="title: Dubai Hills Villa · Dubai Hills Estate; description: A modern family villa designed room by room: serene white bathrooms, a bright kitchen, walnut wall cladding, and playful children's rooms with custom-built bunk houses and themed feature walls." aria-label="Open Dubai Hills Villa gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-dubai-hills-villa-2.jpg" data-gallery="dubai-hills-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-dubai-hills-villa-3.jpg" data-gallery="dubai-hills-villa"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-dubai-hills-villa-4.jpg" data-gallery="dubai-hills-villa"></a>
+          </div>
+          <div class="project reveal" data-cat="commercial">
+            <img src="assets/img/profile/project-harbor-real-estate-1.jpg" alt="Harbor Real Estate open-plan office with video wall" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Commercial · Corporate Office</span><h4>Harbor Real Estate</h4><span class="loc">Sheikh Zayed Road, Dubai</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-harbor-real-estate-1.jpg" data-gallery="harbor-real-estate" data-glightbox="title: Harbor Real Estate · Sheikh Zayed Road; description: A corporate headquarters fit-out for a Dubai real-estate firm. Dark panelled walls, warm timber and linear lighting give the office a confident, executive character." aria-label="Open Harbor Real Estate gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-harbor-real-estate-2.jpg" data-gallery="harbor-real-estate"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-harbor-real-estate-3.jpg" data-gallery="harbor-real-estate"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-harbor-real-estate-4.jpg" data-gallery="harbor-real-estate"></a>
+          </div>
+          <div class="project reveal" data-cat="commercial">
+            <img src="assets/img/profile/project-nammos-1.jpg" alt="Nammos dining terrace under timber and reed pergolas" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Commercial · Restaurant &amp; Beach Club</span><h4>Nammos</h4><span class="loc">Jumeirah Beach, Dubai</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-nammos-1.jpg" data-gallery="nammos" data-glightbox="title: Nammos · Jumeirah Beach; description: A Greek-inspired beachfront restaurant village. Our team handles the interiors and their upkeep, so the timber, shading, stonework and custom furniture stay as striking as they were on opening day." aria-label="Open Nammos gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-nammos-2.jpg" data-gallery="nammos"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-nammos-3.jpg" data-gallery="nammos"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-nammos-4.jpg" data-gallery="nammos"></a>
+          </div>
+          <div class="project reveal" data-cat="commercial">
+            <img src="assets/img/profile/project-dimc-marine-club-1.jpg" alt="DIMC meeting room with sculpted lighting ceiling" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Commercial · Club &amp; Meeting Rooms</span><h4>DIMC Marine Club</h4><span class="loc">Dubai International Marine Club</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-dimc-marine-club-1.jpg" data-gallery="dimc" data-glightbox="title: DIMC Marine Club · Dubai; description: A transformation of the club's meeting and reception spaces inspired by Dubai's maritime spirit: a sculpted lighting ceiling, warm timber floors and bespoke conference tables ready for high-level gatherings." aria-label="Open DIMC Marine Club gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-dimc-marine-club-2.jpg" data-gallery="dimc"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-dimc-marine-club-3.jpg" data-gallery="dimc"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-dimc-marine-club-4.jpg" data-gallery="dimc"></a>
+          </div>
+          <div class="project reveal" data-cat="commercial">
+            <img src="assets/img/profile/project-nail-it-1.jpg" alt="Nail it beauty salon in blush and ivory" loading="lazy">
+            <span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span>
+            <div class="info"><span class="cat">Commercial · Beauty &amp; Wellness</span><h4>Nail it</h4><span class="loc">Jumeirah, Dubai</span></div>
+            <a class="cover glightbox" href="assets/img/profile/project-nail-it-1.jpg" data-gallery="nail-it" data-glightbox="title: Nail it · Jumeirah; description: A boutique beauty salon in soft blush and ivory. Arched niches, custom joinery and integrated lighting create a calm, feminine setting for clients and staff." aria-label="Open Nail it gallery"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-nail-it-2.jpg" data-gallery="nail-it"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-nail-it-3.jpg" data-gallery="nail-it"></a>
+            <a class="glightbox" hidden href="assets/img/profile/project-nail-it-4.jpg" data-gallery="nail-it"></a>
+          </div>
+        </div>
+        <p class="note">Click any project to see more photos. Further references available on request.</p>
       </div>
-      <div class="section" style="padding-top:90px">
-        <div class="wrap">
-          <div class="head-row reveal" style="margin-bottom:10px">
-            <div>
-              <span class="eyebrow">Why it matters to you</span>
-              <h2 class="display">Our own workshop, <em>your advantage.</em></h2>
+    </section>
+
+    <!-- ======= Our Group (Brand) ======= -->
+    <section id="group" class="brands">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="kicker">The BestHomePlus Group</span>
+          <h2>One group. <em>Three disciplines.</em></h2>
+          <p>Interiors, joinery and exteriors are usually split between three different contractors. Within our group they are planned together, priced together and delivered by people who work side by side.</p>
+        </div>
+        <div class="grid">
+          <article class="brand reveal">
+            <div class="img"><img src="assets/img/profile/group-besthomeplus.jpg" alt="Living room and kitchen fitted out by BestHomePlus" loading="lazy"></div>
+            <div class="body">
+              <div class="logo-row"><img src="assets/img/logo.png" alt="BestHomePlus logo"></div>
+              <span class="tag">Design &amp; Fit-Out</span>
+              <h3>BestHomePlus</h3>
+              <p>Interior design, space planning, decoration and turnkey fit-out for residential and commercial spaces, managed by an architect-led team with a costing background.</p>
             </div>
-          </div>
-          <ul class="why-own reveal">
-            <li><h4>Quality control</h4><p>Every piece is made and checked by our own team.</p></li>
-            <li><h4>Faster lead times</h4><p>Production is scheduled around your site, not a supplier's queue.</p></li>
-            <li><h4>No middlemen</h4><p>Direct from workshop to site, with one point of contact.</p></li>
-            <li><h4>Consistent finish</h4><p>Matching materials and details across every room.</p></li>
-            <li><h4>Cost advantage</h4><p>Manufacturer pricing passed on to the project.</p></li>
-          </ul>
-          <div class="joinery-photos">
-            <div class="figure"><img src="assets/img/profile/joinery-bespoke-bunk-house-dubai-hills.jpg" alt="Children's room with a custom-built bunk house, Dubai Hills" loading="lazy"><span class="caption">Bespoke bunk house · Dubai Hills</span></div>
-            <div class="figure"><img src="assets/img/profile/joinery-kitchen.jpg" alt="White classic kitchen joinery" loading="lazy"><span class="caption">Kitchen joinery</span></div>
-            <div class="figure"><img src="assets/img/profile/joinery-walk-in-wardrobe.jpg" alt="White walk-in wardrobe with glass doors" loading="lazy"><span class="caption">Walk-in wardrobe</span></div>
-            <div class="figure"><img src="assets/img/profile/joinery-tv-wall-unit.jpg" alt="TV wall unit with timber shelf" loading="lazy"><span class="caption">TV wall unit</span></div>
-          </div>
-          <p class="materials"><strong>Materials &amp; finishes</strong>Natural wood veneers · Solid hardwood · Lacquered &amp; painted finishes · Textured laminates · Stone &amp; quartz countertops · Premium hardware &amp; soft-close fittings</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= 08 External Works · Mimarco (pages 12-13) ======= -->
-    <section id="external-works" class="on-paper">
-      <div class="split">
-        <div class="split__text reveal">
-          <img src="assets/img/profile/logo-mimarco.png" alt="Mimarco Exteriors logo" class="logo-badge" style="mix-blend-mode:multiply">
-          <span class="eyebrow"><b>08</b>External Works Division</span>
-          <h2 class="display">Beyond interiors. <em>Complete exterior solutions.</em></h2>
-          <p class="welcome__sign" style="margin:14px 0 22px">External Works Division, supported by Mimarco</p>
-          <p>Mimarco has been crafting stone and GRC architecture since 1998, from private villas in Dubai to Alhambra Palace in Jeddah. Through Mimarco, BestHomePlus clients get facades, gardens and outdoor living spaces held to the same standard as their interiors.</p>
-          <div class="figures">
-            <div><span class="num">1998</span><span class="label">Track record since</span></div>
-            <div><span class="num">10 acres</span><span class="label">Stone factory · Aleppo</span></div>
-            <div><span class="num">3,000 m²</span><span class="label">GRC factory · Mazyad, Al Ain</span></div>
-          </div>
-          <ul class="dash-list">
-            <li>External cladding &amp; facades</li>
-            <li>Natural stone &amp; GRC elements</li>
-            <li>Landscaping</li>
-            <li>Hardscaping &amp; paving</li>
-            <li>Outdoor living &amp; kitchens</li>
-            <li>Pergolas &amp; shade structures</li>
-            <li>Swimming pool surrounds</li>
-            <li>Feature &amp; garden lighting</li>
-          </ul>
-        </div>
-        <div class="split__media">
-          <img src="assets/img/profile/mimarco-facade.jpg" alt="Carved stone facade with arched windows by Mimarco" loading="lazy">
-        </div>
-      </div>
-      <div class="section">
-        <div class="wrap">
-          <div class="head-row reveal">
-            <div>
-              <span class="eyebrow">Signature Works</span>
-              <h2 class="display">Stone, GRC &amp; landscapes <em>with character.</em></h2>
+          </article>
+          <article class="brand reveal">
+            <div class="img"><img src="assets/img/profile/joinery-walk-in-wardrobe.jpg" alt="White walk-in wardrobe made by LUXEWD" loading="lazy" style="object-position:center 30%"></div>
+            <div class="body">
+              <div class="logo-row"><img src="assets/img/profile/logo-luxewd.png" alt="LUXEWD Joinery logo"></div>
+              <span class="tag">In-House Joinery</span>
+              <h3>LUXEWD Joinery</h3>
+              <p>Our joinery workshop crafts kitchens, wardrobes, walk-in closets, doors, panelling and bespoke furniture, giving us direct control over quality and lead times.</p>
+              <ul><li>Custom kitchens</li><li>Wardrobes</li><li>Wooden doors</li><li>Wall panelling</li><li>Vanity units</li></ul>
             </div>
-            <p>Selected work includes Jerusalem and Aleppo stone cladding at Alhambra Palace in Jeddah; stone and GRC facades for private villas in Dubai Hills, Zabeel and The Villa; and landscape and hardscape for private villas in Dubai Hills, Arabian Ranches, Meadows, Emirates Hills and Palm Jumeirah.</p>
-          </div>
-          <div class="mosaic">
-            <div class="figure"><img src="assets/img/profile/mimarco-alhambra-palace-jeddah.jpg" alt="Stone arcade at Alhambra Palace, Jeddah" loading="lazy"><span class="caption">Alhambra Palace · Jeddah</span></div>
-            <div class="figure"><img src="assets/img/profile/mimarco-private-villa-dubai-hills.jpg" alt="Stone villa facade in Dubai Hills" loading="lazy"><span class="caption">Private villa · Dubai Hills</span></div>
-            <div class="figure"><img src="assets/img/profile/mimarco-pool-landscape-meadows.jpg" alt="Villa swimming pool and landscape in the Meadows" loading="lazy"><span class="caption">Pool &amp; landscape · Meadows</span></div>
-            <div class="figure"><img src="assets/img/profile/mimarco-pergola-installation.jpg" alt="Pergola being installed" loading="lazy"><span class="caption">Pergola installation</span></div>
-            <div class="figure"><img src="assets/img/profile/mimarco-villa-exterior-meadows.jpg" alt="Villa exterior lit at dusk in the Meadows" loading="lazy"><span class="caption">Villa exterior · Meadows</span></div>
-            <div class="figure"><img src="assets/img/profile/mimarco-hardscape-paving.jpg" alt="Worker laying paving blocks" loading="lazy"><span class="caption">Hardscape &amp; paving</span></div>
-            <div class="figure"><img src="assets/img/profile/mimarco-stone-production.jpg" alt="Stone block being cut in the factory" loading="lazy"><span class="caption">Stone production</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= 09 Why Choose Us (page 14) ======= -->
-    <section class="split split--reverse" id="why-us">
-      <div class="split__text reveal" style="padding-block:100px">
-        <span class="eyebrow"><b>09</b>Why Choose Us</span>
-        <h2 class="display">One partner. <em>Complete solutions.</em></h2>
-        <p style="margin-top:20px">From the first design concept to the final finishing touch, we bring every stage of your project together.</p>
-        <div class="why" style="grid-template-columns:1fr 1fr">
-          <div><i class="bi bi-bullseye"></i><h4>Single point of responsibility</h4><p>One contract and one accountable team for design, build and joinery, with no gaps between contractors.</p></div>
-          <div><i class="bi bi-house-gear"></i><h4>In-house manufacturing</h4><p>Our LUXEWD workshop gives us direct control over joinery quality, cost and lead times.</p></div>
-          <div><i class="bi bi-layout-split"></i><h4>Interior &amp; exterior expertise</h4><p>With Mimarco, one team can deliver the facade, the garden and every room inside.</p></div>
-          <div><i class="bi bi-receipt"></i><h4>Cost transparency</h4><p>Itemised BOQs and costing rooted in 30+ years of group experience.</p></div>
-          <div><i class="bi bi-clock"></i><h4>Timeline management</h4><p>Realistic programmes, coordinated trades and regular progress updates.</p></div>
-          <div><i class="bi bi-rulers"></i><h4>Architect-led team</h4><p>Design decisions are made by professionals who understand how buildings are built.</p></div>
-        </div>
-      </div>
-      <div class="split__media">
-        <img src="assets/img/profile/why-choose-us.jpg" alt="Feature wall with concealed lighting and TV niche" loading="lazy">
-      </div>
-    </section>
-
-    <!-- ======= 10 Selected Projects (page 15) ======= -->
-    <section class="section projects-hero" id="projects" style="background-image:url('assets/img/profile/projects-nammos-terrace.jpg')">
-      <div class="wrap reveal">
-        <span class="eyebrow"><b style="color:var(--paper)">10</b>Portfolio</span>
-        <h2 class="display">Selected <em style="color:var(--gold-light)">projects.</em></h2>
-        <p style="max-width:460px;margin-top:20px;color:var(--mint)">A selection of residential and commercial projects completed by BestHomePlus and its group companies across Dubai.</p>
-        <div class="project-index">
-          <div>
-            <h5>RESIDENTIAL</h5>
-            <a href="#the-lofts">The Lofts <span>01</span></a>
-            <a href="#meadows-villa">Meadows Villa <span>02</span></a>
-            <a href="#al-barari-villa">Al Barari Villa <span>03</span></a>
-            <a href="#motor-city-villa">Motor City Villa <span>04</span></a>
-            <a href="#dubai-hills-villa">Dubai Hills Villa <span>05</span></a>
-          </div>
-          <div>
-            <h5>COMMERCIAL</h5>
-            <a href="#harbor-real-estate">Harbor Real Estate <span>06</span></a>
-            <a href="#nammos">Nammos <span>07</span></a>
-            <a href="#dimc-marine-club">DIMC Marine Club <span>08</span></a>
-            <a href="#nail-it">Nail it <span>09</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project 01 (page 16) -->
-    <article class="project" id="the-lofts">
-      <div class="project__text reveal">
-        <span class="eyebrow">Residential · Apartment</span>
-        <h3>The Lofts</h3>
-        <p class="where">Downtown Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Private client</span></div>
-          <div><small>Project value</small><span>AED 3,000,000</span></div>
-          <div><small>Contract</small><span>Direct · Turnkey</span></div>
-          <div><small>Joinery</small><span>LUXEWD</span></div>
-        </div>
-        <p>A complete turnkey fit-out of a double-height residence. Warm minimalism, concealed lighting and full-height joinery give the apartment a calm, gallery-like feel.</p>
-        <ul class="dash-list">
-          <li>Design &amp; space planning</li><li>Full-height feature TV wall</li><li>Kitchen with stone island</li>
-          <li>Gypsum ceilings &amp; cove lighting</li><li>Bathrooms &amp; vanities</li><li>Timber flooring &amp; finishes</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">01 / 09</span>
-        <a href="assets/img/profile/project-the-lofts-1.jpg" class="glightbox" data-gallery="the-lofts"><img src="assets/img/profile/project-the-lofts-1.jpg" alt="The Lofts living room with cream sofa and kitchen" loading="lazy"></a>
-        <a href="assets/img/profile/project-the-lofts-2.jpg" class="glightbox" data-gallery="the-lofts"><img src="assets/img/profile/project-the-lofts-2.jpg" alt="The Lofts kitchen with dark marble island" loading="lazy"></a>
-        <a href="assets/img/profile/project-the-lofts-3.jpg" class="glightbox" data-gallery="the-lofts"><img src="assets/img/profile/project-the-lofts-3.jpg" alt="The Lofts kitchen and dining area" loading="lazy"></a>
-        <a href="assets/img/profile/project-the-lofts-4.jpg" class="glightbox" data-gallery="the-lofts"><img src="assets/img/profile/project-the-lofts-4.jpg" alt="The Lofts bathroom with backlit vanity" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 02 (page 17) -->
-    <article class="project" id="meadows-villa">
-      <div class="project__text reveal">
-        <span class="eyebrow">Residential · Villa</span>
-        <h3>Meadows Villa</h3>
-        <p class="where">The Meadows, Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Private client</span></div>
-          <div><small>Project value</small><span>AED 3,250,000</span></div>
-          <div><small>Contract</small><span>Direct · Turnkey</span></div>
-          <div><small>External works</small><span>Mimarco</span></div>
-        </div>
-        <p>A classic-contemporary villa with layered wall mouldings, polished marble and a soft silver-grey palette. All cabinetry and carpentry was made in-house, and Mimarco completed the pool deck, landscape and hardscape.</p>
-        <ul class="dash-list">
-          <li>Wall moulding &amp; panelling</li><li>Marble flooring</li><li>Formal dining &amp; living</li>
-          <li>Master suite &amp; dressing room</li><li>Furniture, curtains &amp; lighting</li><li>Pool deck &amp; landscape</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">02 / 09</span>
-        <a href="assets/img/profile/project-meadows-villa-1.jpg" class="glightbox" data-gallery="meadows-villa"><img src="assets/img/profile/project-meadows-villa-1.jpg" alt="Meadows Villa formal dining room with wall mouldings" loading="lazy"></a>
-        <a href="assets/img/profile/project-meadows-villa-2.jpg" class="glightbox" data-gallery="meadows-villa"><img src="assets/img/profile/project-meadows-villa-2.jpg" alt="Meadows Villa exterior at dusk" loading="lazy"></a>
-        <a href="assets/img/profile/project-meadows-villa-3.jpg" class="glightbox" data-gallery="meadows-villa"><img src="assets/img/profile/project-meadows-villa-3.jpg" alt="Meadows Villa master bedroom" loading="lazy"></a>
-        <a href="assets/img/profile/project-meadows-villa-4.jpg" class="glightbox" data-gallery="meadows-villa"><img src="assets/img/profile/project-meadows-villa-4.jpg" alt="Meadows Villa pool deck and landscape" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 03 (page 18) -->
-    <article class="project" id="al-barari-villa">
-      <div class="project__text reveal">
-        <span class="eyebrow">Residential · Villa</span>
-        <h3>Al Barari Villa</h3>
-        <p class="where">Al Barari, Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Private client</span></div>
-          <div><small>Project value</small><span>AED 3,000,000</span></div>
-          <div><small>Contract</small><span>Direct · Turnkey</span></div>
-          <div><small>Joinery</small><span>LUXEWD</span></div>
-        </div>
-        <p>A full interior fit-out of a family villa. A double-height entrance with a marble staircase leads into bright living spaces in soft neutrals, with a white classic kitchen and bespoke shelving made in our workshop.</p>
-        <ul class="dash-list">
-          <li>Double-height entrance hall</li><li>Marble staircase &amp; flooring</li><li>Formal &amp; family living rooms</li>
-          <li>Gypsum ceilings &amp; cove lighting</li><li>White classic kitchen</li><li>Bathrooms &amp; freestanding tub</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">03 / 09</span>
-        <a href="assets/img/profile/project-al-barari-villa-1.jpg" class="glightbox" data-gallery="al-barari-villa"><img src="assets/img/profile/project-al-barari-villa-1.jpg" alt="Al Barari Villa double-height entrance with marble staircase" loading="lazy"></a>
-        <a href="assets/img/profile/project-al-barari-villa-2.jpg" class="glightbox" data-gallery="al-barari-villa"><img src="assets/img/profile/project-al-barari-villa-2.jpg" alt="Al Barari Villa living room" loading="lazy"></a>
-        <a href="assets/img/profile/project-al-barari-villa-3.jpg" class="glightbox" data-gallery="al-barari-villa"><img src="assets/img/profile/project-al-barari-villa-3.jpg" alt="Al Barari Villa family living room" loading="lazy"></a>
-        <a href="assets/img/profile/project-al-barari-villa-4.jpg" class="glightbox" data-gallery="al-barari-villa"><img src="assets/img/profile/project-al-barari-villa-4.jpg" alt="Al Barari Villa bathroom with freestanding tub" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 04 (page 19) -->
-    <article class="project" id="motor-city-villa">
-      <div class="project__text reveal">
-        <span class="eyebrow">Residential · Villa</span>
-        <h3>Motor City Villa</h3>
-        <p class="where">Motor City, Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Private client</span></div>
-          <div><small>Scope</small><span>Interior fit-out</span></div>
-          <div><small>Contract</small><span>Direct · Turnkey</span></div>
-          <div><small>Signature</small><span>Marble TV wall</span></div>
-        </div>
-        <p>Classic elegance meets modern living. A marble TV wall with concealed lighting anchors the family room, while a white marble dining table sits beneath a crystal chandelier.</p>
-        <ul class="dash-list">
-          <li>Marble TV wall cladding</li><li>Concealed &amp; feature lighting</li><li>Formal dining room</li>
-          <li>White classic kitchen</li><li>Backlit-mirror bathrooms</li><li>Decorative lattice screens</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">04 / 09</span>
-        <a href="assets/img/profile/project-motor-city-villa-1.jpg" class="glightbox" data-gallery="motor-city-villa"><img src="assets/img/profile/project-motor-city-villa-1.jpg" alt="Motor City Villa family room with marble TV wall" loading="lazy"></a>
-        <a href="assets/img/profile/project-motor-city-villa-2.jpg" class="glightbox" data-gallery="motor-city-villa"><img src="assets/img/profile/project-motor-city-villa-2.jpg" alt="Motor City Villa dining table under a crystal chandelier" loading="lazy"></a>
-        <a href="assets/img/profile/project-motor-city-villa-3.jpg" class="glightbox" data-gallery="motor-city-villa"><img src="assets/img/profile/project-motor-city-villa-3.jpg" alt="Motor City Villa white classic kitchen" loading="lazy"></a>
-        <a href="assets/img/profile/project-motor-city-villa-4.jpg" class="glightbox" data-gallery="motor-city-villa"><img src="assets/img/profile/project-motor-city-villa-4.jpg" alt="Motor City Villa decorative lattice screen" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 05 (page 20) -->
-    <article class="project" id="dubai-hills-villa">
-      <div class="project__text reveal">
-        <span class="eyebrow">Residential · Villa</span>
-        <h3>Dubai Hills Villa</h3>
-        <p class="where">Dubai Hills Estate, Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Private client</span></div>
-          <div><small>Scope</small><span>Interior fit-out</span></div>
-          <div><small>Contract</small><span>Direct · Turnkey</span></div>
-          <div><small>Joinery</small><span>In-house</span></div>
-        </div>
-        <p>A modern family villa designed room by room: serene white bathrooms, a bright kitchen, walnut wall cladding, and playful children's rooms with custom-built bunk houses and themed feature walls.</p>
-        <ul class="dash-list">
-          <li>Children's rooms &amp; bunk houses</li><li>Themed feature walls</li><li>Modern white bathrooms</li>
-          <li>Kitchen &amp; joinery</li><li>Walnut wall cladding</li><li>Glass balustrades</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">05 / 09</span>
-        <a href="assets/img/profile/project-dubai-hills-villa-1.jpg" class="glightbox" data-gallery="dubai-hills-villa"><img src="assets/img/profile/project-dubai-hills-villa-1.jpg" alt="Dubai Hills Villa children's room with world-map feature wall" loading="lazy"></a>
-        <a href="assets/img/profile/project-dubai-hills-villa-2.jpg" class="glightbox" data-gallery="dubai-hills-villa"><img src="assets/img/profile/project-dubai-hills-villa-2.jpg" alt="Dubai Hills Villa white bathroom with round mirrors" loading="lazy"></a>
-        <a href="assets/img/profile/project-dubai-hills-villa-3.jpg" class="glightbox" data-gallery="dubai-hills-villa"><img src="assets/img/profile/project-dubai-hills-villa-3.jpg" alt="Dubai Hills Villa custom-built bunk house" loading="lazy"></a>
-        <a href="assets/img/profile/project-dubai-hills-villa-4.jpg" class="glightbox" data-gallery="dubai-hills-villa"><img src="assets/img/profile/project-dubai-hills-villa-4.jpg" alt="Dubai Hills Villa bright white kitchen" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 06 (page 21) -->
-    <article class="project" id="harbor-real-estate">
-      <div class="project__text reveal">
-        <span class="eyebrow">Commercial · Corporate Office</span>
-        <h3>Harbor Real Estate</h3>
-        <p class="where">Sheikh Zayed Road, Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Harbor Real Estate</span></div>
-          <div><small>Sector</small><span>Corporate office</span></div>
-          <div><small>Contract</small><span>Design &amp; fit-out</span></div>
-          <div><small>Joinery</small><span>LUXEWD</span></div>
-        </div>
-        <p>A corporate headquarters fit-out for a Dubai real-estate firm. Dark panelled walls, warm timber and linear lighting give the office a confident, executive character.</p>
-        <ul class="dash-list">
-          <li>Boardroom &amp; bespoke tables</li><li>Executive offices</li><li>Open-plan workstations</li>
-          <li>Media &amp; video wall</li><li>Wall panelling &amp; shelving</li><li>Ceilings &amp; linear lighting</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">06 / 09</span>
-        <a href="assets/img/profile/project-harbor-real-estate-1.jpg" class="glightbox" data-gallery="harbor-real-estate"><img src="assets/img/profile/project-harbor-real-estate-1.jpg" alt="Harbor Real Estate open-plan office with video wall" loading="lazy"></a>
-        <a href="assets/img/profile/project-harbor-real-estate-2.jpg" class="glightbox" data-gallery="harbor-real-estate"><img src="assets/img/profile/project-harbor-real-estate-2.jpg" alt="Harbor Real Estate executive office" loading="lazy"></a>
-        <a href="assets/img/profile/project-harbor-real-estate-3.jpg" class="glightbox" data-gallery="harbor-real-estate"><img src="assets/img/profile/project-harbor-real-estate-3.jpg" alt="Harbor Real Estate boardroom" loading="lazy"></a>
-        <a href="assets/img/profile/project-harbor-real-estate-4.jpg" class="glightbox" data-gallery="harbor-real-estate"><img src="assets/img/profile/project-harbor-real-estate-4.jpg" alt="Harbor Real Estate office with panelled walls" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 07 (page 22) -->
-    <article class="project" id="nammos">
-      <div class="project__text reveal">
-        <span class="eyebrow">Commercial · Restaurant &amp; Beach Club</span>
-        <h3>Nammos</h3>
-        <p class="where">Jumeirah Beach, Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Nammos Dubai</span></div>
-          <div><small>Project value</small><span>AED 3,500,000</span></div>
-          <div><small>Scope</small><span>Fit-out &amp; maintenance</span></div>
-          <div><small>Sector</small><span>F&amp;B · Hospitality</span></div>
-        </div>
-        <p>A Greek-inspired beachfront restaurant village. Our team handles the interiors and their upkeep, so the timber, shading, stonework and custom furniture stay as striking as they were on opening day.</p>
-        <ul class="dash-list">
-          <li>Timber &amp; reed pergolas</li><li>Dining terraces &amp; lounges</li><li>Beach cabanas &amp; daybeds</li>
-          <li>Custom furniture restoration</li><li>Stone &amp; decorative finishes</li><li>Planned maintenance</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">07 / 09</span>
-        <a href="assets/img/profile/project-nammos-1.jpg" class="glightbox" data-gallery="nammos"><img src="assets/img/profile/project-nammos-1.jpg" alt="Nammos dining terrace under timber and reed pergolas" loading="lazy"></a>
-        <a href="assets/img/profile/project-nammos-2.jpg" class="glightbox" data-gallery="nammos"><img src="assets/img/profile/project-nammos-2.jpg" alt="Nammos garden terrace with pergola" loading="lazy"></a>
-        <a href="assets/img/profile/project-nammos-3.jpg" class="glightbox" data-gallery="nammos"><img src="assets/img/profile/project-nammos-3.jpg" alt="BestHomePlus team maintaining the Nammos terrace" loading="lazy"></a>
-        <a href="assets/img/profile/project-nammos-4.jpg" class="glightbox" data-gallery="nammos"><img src="assets/img/profile/project-nammos-4.jpg" alt="Nammos beach daybeds and stone finishes" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 08 (page 23) -->
-    <article class="project" id="dimc-marine-club">
-      <div class="project__text reveal">
-        <span class="eyebrow">Commercial · Club &amp; Meeting Rooms</span>
-        <h3>DIMC Marine Club</h3>
-        <p class="where">Dubai International Marine Club, Dubai</p>
-        <div class="meta">
-          <div><small>Client</small><span>DIMC</span></div>
-          <div><small>Scope</small><span>Renovation &amp; fit-out</span></div>
-          <div><small>Sector</small><span>Club · Corporate</span></div>
-          <div><small>Contract</small><span>Direct</span></div>
-        </div>
-        <p>A transformation of the club's meeting and reception spaces inspired by Dubai's maritime spirit: a sculpted lighting ceiling, warm timber floors and bespoke conference tables ready for high-level gatherings.</p>
-        <ul class="dash-list">
-          <li>Feature ceiling &amp; lighting</li><li>Timber flooring</li><li>Bespoke conference tables</li>
-          <li>Reception &amp; lobby</li><li>Curved timber feature walls</li><li>AV integration</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">08 / 09</span>
-        <a href="assets/img/profile/project-dimc-marine-club-1.jpg" class="glightbox" data-gallery="dimc-marine-club"><img src="assets/img/profile/project-dimc-marine-club-1.jpg" alt="DIMC meeting room with sculpted lighting ceiling" loading="lazy"></a>
-        <a href="assets/img/profile/project-dimc-marine-club-2.jpg" class="glightbox" data-gallery="dimc-marine-club"><img src="assets/img/profile/project-dimc-marine-club-2.jpg" alt="DIMC reception with curved timber walls" loading="lazy"></a>
-        <a href="assets/img/profile/project-dimc-marine-club-3.jpg" class="glightbox" data-gallery="dimc-marine-club"><img src="assets/img/profile/project-dimc-marine-club-3.jpg" alt="DIMC conference table on timber floor" loading="lazy"></a>
-        <a href="assets/img/profile/project-dimc-marine-club-4.jpg" class="glightbox" data-gallery="dimc-marine-club"><img src="assets/img/profile/project-dimc-marine-club-4.jpg" alt="DIMC oval conference table under feature ceiling" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- Project 09 (page 24) -->
-    <article class="project" id="nail-it">
-      <div class="project__text reveal">
-        <span class="eyebrow">Commercial · Beauty &amp; Wellness</span>
-        <h3>Nail it</h3>
-        <p class="where">Jumeirah, Dubai, UAE</p>
-        <div class="meta">
-          <div><small>Client</small><span>Nail it</span></div>
-          <div><small>Project value</small><span>AED 1,600,000</span></div>
-          <div><small>Contract</small><span>Direct · Turnkey</span></div>
-          <div><small>Joinery</small><span>LUXEWD</span></div>
-        </div>
-        <p>A boutique beauty salon in soft blush and ivory. Arched niches, custom joinery and integrated lighting create a calm, feminine setting for clients and staff.</p>
-        <ul class="dash-list">
-          <li>Manicure &amp; pedicure stations</li><li>Private treatment rooms</li><li>Retail display wall</li>
-          <li>Custom vanities &amp; basins</li><li>Arched niches &amp; joinery</li><li>Linear &amp; cove lighting</li>
-        </ul>
-      </div>
-      <div class="project__gallery">
-        <span class="project__count">09 / 09</span>
-        <a href="assets/img/profile/project-nail-it-1.jpg" class="glightbox" data-gallery="nail-it"><img src="assets/img/profile/project-nail-it-1.jpg" alt="Nail it pedicure stations in blush and ivory" loading="lazy"></a>
-        <a href="assets/img/profile/project-nail-it-2.jpg" class="glightbox" data-gallery="nail-it"><img src="assets/img/profile/project-nail-it-2.jpg" alt="Nail it private treatment room with arched niche" loading="lazy"></a>
-        <a href="assets/img/profile/project-nail-it-3.jpg" class="glightbox" data-gallery="nail-it"><img src="assets/img/profile/project-nail-it-3.jpg" alt="Nail it custom vanity with pink basin" loading="lazy"></a>
-        <a href="assets/img/profile/project-nail-it-4.jpg" class="glightbox" data-gallery="nail-it"><img src="assets/img/profile/project-nail-it-4.jpg" alt="Nail it retail display wall" loading="lazy"></a>
-      </div>
-    </article>
-
-    <!-- ======= 11 Project References (page 25) ======= -->
-    <section class="section" id="references">
-      <div class="wrap">
-        <span class="eyebrow"><b>11</b>Track Record</span>
-        <h2 class="display" style="margin-bottom:56px">Project <em>references.</em></h2>
-        <div class="refs">
-          <div style="overflow-x:auto">
-            <h5>COMPLETED PROJECTS</h5>
-            <table class="table">
-              <thead><tr><th></th><th>Project</th><th>Client</th><th>Consultant</th><th class="v">Value (AED)</th></tr></thead>
-              <tbody>
-                <tr><td class="n">01</td><td>National Bonds · Muhaisnah</td><td>National Bonds</td><td>NBC</td><td class="v">8,200,000</td></tr>
-                <tr><td class="n">02</td><td>National Bonds · TECOM</td><td>National Bonds</td><td>NBC</td><td class="v">7,650,000</td></tr>
-                <tr><td class="n">03</td><td>Andalusia · 3 Villas</td><td>National Bonds</td><td>NBC</td><td class="v">6,700,000</td></tr>
-                <tr><td class="n">04</td><td>Millennium Plaza Hotel</td><td>Arcan</td><td>Asia Prime Contracting</td><td class="v">4,200,000</td></tr>
-                <tr><td class="n">05</td><td>Al Qiyadah Mall · External Stone Cladding</td><td>Al Naboodah</td><td>Asia Prime Contracting</td><td class="v">3,650,000</td></tr>
-                <tr><td class="n">06</td><td>Nammos Restaurant</td><td>Nammos Dubai</td><td>Direct</td><td class="v">3,500,000</td></tr>
-                <tr><td class="n">07</td><td>Meadows Villa</td><td>Private client</td><td>Direct</td><td class="v">3,250,000</td></tr>
-                <tr><td class="n">08</td><td>The Lofts</td><td>Private client</td><td>Direct</td><td class="v">3,000,000</td></tr>
-                <tr><td class="n">09</td><td>Barari Villa</td><td>Private client</td><td>Direct</td><td class="v">3,000,000</td></tr>
-                <tr><td class="n">10</td><td>Private Villa</td><td>Brother Gas</td><td>Direct</td><td class="v">3,000,000</td></tr>
-                <tr><td class="n">11</td><td>The 16 Villas</td><td>Imagine</td><td>Direct</td><td class="v">2,950,000</td></tr>
-                <tr><td class="n">12</td><td>2P + G + 8 Building</td><td>Arcan</td><td>Direct</td><td class="v">2,500,000</td></tr>
-                <tr><td class="n">13</td><td>Nail it</td><td>Nail it</td><td>Direct</td><td class="v">1,600,000</td></tr>
-                <tr><td class="n">14</td><td>Brother Gas Bottling &amp; Distribution</td><td>Brother Gas</td><td>Direct</td><td class="v">1,300,000</td></tr>
-              </tbody>
-              <tfoot><tr><td></td><td colspan="3">Total · 14 completed projects</td><td class="v">54,500,000</td></tr></tfoot>
-            </table>
-          </div>
-          <div>
-            <h5>ONGOING PROJECTS</h5>
-            <table class="table">
-              <thead><tr><th></th><th>Project</th><th>Consultant</th><th class="v">AED</th></tr></thead>
-              <tbody>
-                <tr><td class="n">01</td><td>JAD 171<small>JAD Global</small></td><td>Lacasa</td><td class="v">7,200,000</td></tr>
-                <tr><td class="n">02</td><td>511 Jebel Ali<small>Private client</small></td><td>Moon Arch</td><td class="v">4,200,000</td></tr>
-                <tr><td class="n">03</td><td>Khawaneej Villa<small>Private client</small></td><td>Direct</td><td class="v">1,300,000</td></tr>
-              </tbody>
-              <tfoot><tr><td></td><td colspan="2">Total ongoing</td><td class="v">12,700,000</td></tr></tfoot>
-            </table>
-            <div class="combined">
-              <small>Combined value, completed &amp; ongoing</small>
-              <div class="num"><small>AED</small> 67.2<small>M</small></div>
-              <p>All projects located in Dubai, UAE. Further references available on request.</p>
+          </article>
+          <article class="brand reveal">
+            <div class="img"><img src="assets/img/profile/mimarco-facade.jpg" alt="Carved stone facade by Mimarco" loading="lazy"></div>
+            <div class="body">
+              <div class="logo-row"><img src="assets/img/profile/logo-mimarco.png" alt="Mimarco Exteriors logo" style="mix-blend-mode:multiply"></div>
+              <span class="tag">External Works · Since 1998</span>
+              <h3><a href="https://mimar-co.com/" target="_blank" rel="noopener">Mimarco</a></h3>
+              <p>Natural stone and GRC facades, landscape and hardscape, pergolas and outdoor living, backed by its own stone and GRC production facilities.</p>
+              <ul><li>Stone &amp; GRC facades</li><li>Landscaping</li><li>Pergolas</li><li>Pool surrounds</li></ul>
             </div>
-          </div>
+          </article>
+        </div>
+        <p class="motto">One contract · One team · One point of responsibility</p>
+      </div>
+    </section>
+
+    <!-- ======= Clients ======= -->
+    <section class="clients bg-cream">
+      <div class="container">
+        <div class="section-title reveal" style="margin-bottom:40px">
+          <span class="kicker">Clients &amp; Partners</span>
+          <h2>Trusted by <em>those we build for.</em></h2>
+        </div>
+        <ul class="grid reveal">
+          <li><strong>National Bonds</strong><small>Developer</small></li>
+          <li><strong>Al Naboodah</strong><small>Contracting</small></li>
+          <li><strong>Arcan</strong><small>Project Management</small></li>
+          <li><strong>JAD Global</strong><small>Developer</small></li>
+          <li><strong>Dubai Bank</strong><small>Banking</small></li>
+          <li><strong>DIMC</strong><small>Marine Club</small></li>
+          <li><strong>Marriott Hotel Apartments</strong><small>Hospitality</small></li>
+          <li><strong>Nammos Dubai</strong><small>Semi-Government</small></li>
+          <li><strong>Harbor Real Estate</strong><small>Corporate</small></li>
+          <li><strong>Brother Gas</strong><small>Industrial</small></li>
+          <li><strong>Asia Prime Contracting</strong><small>Contractor</small></li>
+          <li><strong>Nail it</strong><small>Beauty &amp; Wellness</small></li>
+        </ul>
+        <div class="licence">
+          <span><i class="bi bi-patch-check"></i>Licence No. <strong>672967</strong></span>
+          <span><i class="bi bi-building"></i>Dubai Chamber <strong>207178</strong></span>
+          <span><i class="bi bi-calendar"></i>Licensed since <strong>28 Jun 2012</strong></span>
         </div>
       </div>
     </section>
 
-    <!-- ======= 12 Clients, Partners & Credentials (page 26) ======= -->
-    <section class="section on-paper" id="clients">
-      <div class="wrap">
-        <span class="eyebrow"><b>12</b>Clients, Partners &amp; Credentials</span>
-        <h2 class="display" style="margin-bottom:56px">Trusted by <em>those we build for.</em></h2>
-        <div class="creds">
-          <div>
-            <ul class="clients">
-              <li><strong>National Bonds</strong><small>Developer</small></li>
-              <li><strong>Al Naboodah</strong><small>Contracting</small></li>
-              <li><strong>Arcan</strong><small>Project management</small></li>
-              <li><strong>JAD Global</strong><small>Developer</small></li>
-              <li><strong>Dubai Bank</strong><small>Banking</small></li>
-              <li><strong>DIMC</strong><small>Marine club</small></li>
-              <li><strong>Marriott Hotel Apartments</strong><small>Hospitality</small></li>
-              <li><strong>Nammos Dubai</strong><small>Semi-government</small></li>
-              <li><strong>Harbor Real Estate</strong><small>Corporate</small></li>
-              <li><strong>Brother Gas</strong><small>Industrial</small></li>
-              <li><strong>Asia Prime Contracting</strong><small>Contractor</small></li>
-              <li><strong>Nail it</strong><small>Beauty &amp; wellness</small></li>
-            </ul>
-            <div class="two-lists">
-              <div>
-                <h5>Consultants we have worked with</h5>
-                <ul><li>National Bureau Consultancy</li><li>BHNS Engineering Consultant</li><li>Lacasa · Moon Arch</li></ul>
-              </div>
-              <div>
-                <h5>Group companies</h5>
-                <ul><li>LUXEWD Joinery</li><li>Mimarco External Works</li></ul>
-              </div>
-            </div>
+    <!-- ======= Contact ======= -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="kicker">Contact Us</span>
+          <h2>Your vision. Our expertise. <em>One complete solution.</em></h2>
+        </div>
+        <div class="info">
+          <div class="info-box reveal">
+            <i class="bi bi-geo-alt"></i>
+            <h3>Visit Our Office &amp; Workshop</h3>
+            <p>Warehouse 4, 19th Street, Nadd Al Hamar<br>P.O. Box 47407, Dubai, UAE</p>
           </div>
-          <aside class="reg">
-            <h5>Registration</h5>
-            <h3>Licensed &amp; registered in Dubai</h3>
-            <dl>
-              <dt>Licence no.</dt><dd>672967</dd>
-              <dt>Legal form</dt><dd>L.L.C</dd>
-              <dt>Issued</dt><dd>28 Jun 2012</dd>
-              <dt>Valid until</dt><dd>27 Jun 2027</dd>
-              <dt>Register no.</dt><dd>1098130</dd>
-              <dt>Dubai Chamber</dt><dd>207178</dd>
-            </dl>
-            <h5>Licensed activities</h5>
-            <ul class="dash-list">
-              <li>Interior decoration</li>
-              <li>Carpentry &amp; wood flooring</li>
-              <li>Painting contracting</li>
-              <li>Floor &amp; wall tiling</li>
-              <li>Sanitary installation &amp; pipes</li>
-              <li>Electrical fittings &amp; maintenance</li>
-              <li>Building maintenance</li>
-              <li>Building cleaning services</li>
-            </ul>
-          </aside>
+          <div class="info-box reveal">
+            <i class="bi bi-envelope"></i>
+            <h3>Email Us</h3>
+            <p><a href="mailto:info@besthomeplus.net">info@besthomeplus.net</a><br><a href="https://www.instagram.com/besthomeplusdecor/" target="_blank" rel="noopener">@besthomeplusdecor</a></p>
+          </div>
+          <div class="info-box reveal">
+            <i class="bi bi-telephone"></i>
+            <h3>Call Us</h3>
+            <p>Mobile &amp; WhatsApp: <a href="tel:+971566616168">+971 56 661 6168</a><br>Office: <a href="tel:+97142851193">+971 4 285 1193</a></p>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ======= 13 Contact (page 27) ======= -->
-    <section class="contact" id="contact">
-      <div class="contact__text reveal">
-        <img src="assets/img/profile/logo-white.png" alt="Best Home Plus logo" style="height:52px;width:auto;margin-bottom:46px">
-        <h2 class="display">Let's build something <em>exceptional.</em></h2>
-        <p style="margin-top:14px">Your vision. Our expertise. One complete solution.</p>
-        <div class="contact-grid">
-          <div><small>Mobile &amp; WhatsApp</small><a href="tel:+971566616168">+971 56 661 6168</a></div>
-          <div><small>Office</small><a href="tel:+97142851193">+971 4 285 1193</a></div>
-          <div><small>Email</small><a href="mailto:info@besthomeplus.net">info@besthomeplus.net</a></div>
-          <div><small>Website</small><span>www.besthomeplus.net</span></div>
-          <div><small>Instagram</small><a href="https://www.instagram.com/besthomeplusdecor/" target="_blank" rel="noopener">@besthomeplusdecor</a></div>
-          <div><small>Chat with us</small><a href="https://wa.me/971566616168" target="_blank" rel="noopener">WhatsApp →</a></div>
-        </div>
-        <a href="https://linktr.ee/besthomeplusdecore" target="_blank" rel="noopener" class="btn">All our links in one place · Open our Linktree →</a>
-
-        <form action="contact.php" method="post" class="form">
-          <span class="eyebrow full" style="margin:40px 0 0">Send us a message</span>
-          <input type="text" name="name" placeholder="Your name" required>
-          <input type="email" name="email" placeholder="Your email" required>
-          <input type="text" name="subject" placeholder="Subject" class="full" required>
-          <textarea name="message" placeholder="Tell us about your project" class="full" required></textarea>
-          <div class="full"><button type="submit" class="btn btn--solid">Send message</button></div>
-        </form>
-      </div>
-      <div class="contact__media">
-        <div class="figure"><img src="assets/img/profile/contact-team.jpg" alt="The BestHomePlus site team" loading="lazy"></div>
-        <a class="figure" href="https://www.google.com/maps/search/?api=1&query=Warehouse+4+19th+Street+Nadd+Al+Hamar+Dubai" target="_blank" rel="noopener"><img src="assets/img/profile/contact-map.jpg" alt="Map showing the BestHomePlus office and workshop in Nadd Al Hamar" loading="lazy"></a>
-        <div class="contact__visit">
-          <h5>Visit our office &amp; workshop</h5>
-          <strong>Warehouse 4, 19th Street, Nadd Al Hamar<br>P.O. Box 47407, Dubai, UAE</strong>
-          <a href="https://www.google.com/maps/search/?api=1&query=Warehouse+4+19th+Street+Nadd+Al+Hamar+Dubai" target="_blank" rel="noopener">Open in Google Maps →</a>
+        <div class="row">
+          <a class="map reveal" href="https://www.google.com/maps/search/?api=1&query=Warehouse+4+19th+Street+Nadd+Al+Hamar+Dubai" target="_blank" rel="noopener">
+            <img src="assets/img/profile/contact-map.jpg" alt="Map showing the BestHomePlus office and workshop in Nadd Al Hamar" loading="lazy">
+            <span><i class="bi bi-geo-alt-fill"></i> Open in Google Maps</span>
+          </a>
+          <form action="contact.php" method="post" class="reveal">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="subject" placeholder="Subject" class="full" required>
+            <textarea name="message" placeholder="Tell us about your project" class="full" required></textarea>
+            <button type="submit" class="btn full">Send Message</button>
+          </form>
         </div>
       </div>
     </section>
@@ -858,31 +434,64 @@
   </main>
 
   <!-- ======= Footer ======= -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <div>&copy; Copyright <strong>Best Home Plus Interior Decoration L.L.C</strong>. All Rights Reserved</div>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#group">Our Group</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="GetOffer">Get Offer</a>
-      </nav>
-      <span class="slogan">TIMING · ACCURACY · CREATIVITY</span>
-      <div class="social">
-        <a href="https://www.instagram.com/besthomeplusdecor/" aria-label="Instagram" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a>
-        <a href="http://facebook.com/besthomep" aria-label="Facebook" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a>
-        <a href="http://t.me/BestHomePlus" aria-label="Telegram" target="_blank" rel="noopener"><i class="bi bi-telegram"></i></a>
-        <a href="https://wa.me/971566616168" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
+  <footer id="footer">
+    <div class="container top">
+      <div class="brand-col">
+        <img src="assets/img/profile/logo-white.png" alt="Best Home Plus logo">
+        <p>Interior design, turnkey fit-out, bespoke joinery and external works for residential and commercial clients across the UAE.</p>
+        <span class="slogan">TIMING · ACCURACY · CREATIVITY</span>
+      </div>
+      <div>
+        <h4>Useful Links</h4>
+        <ul>
+          <li><i class="bi bi-chevron-right"></i><a href="#hero">Home</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#about">About Us</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#projects">Projects</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#group">Our Group</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="GetOffer">Get Offer</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul>
+          <li><i class="bi bi-chevron-right"></i><a href="#services">Residential Fit-Out</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#services">Commercial Fit-Out</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#services">Renovation &amp; Refurbishment</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#services">Design &amp; Space Planning</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#services">Bespoke Joinery</a></li>
+          <li><i class="bi bi-chevron-right"></i><a href="#services">External Works &amp; Landscape</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><i class="bi bi-geo-alt"></i>Warehouse 4, 19th Street, Nadd Al Hamar, P.O. Box 47407, Dubai, UAE</li>
+          <li><i class="bi bi-phone"></i><a href="tel:+971566616168">+971 56 661 6168</a></li>
+          <li><i class="bi bi-telephone"></i><a href="tel:+97142851193">+971 4 285 1193</a></li>
+          <li><i class="bi bi-envelope"></i><a href="mailto:info@besthomeplus.net">info@besthomeplus.net</a></li>
+          <li><i class="bi bi-link-45deg"></i><a href="https://linktr.ee/besthomeplusdecore" target="_blank" rel="noopener">All our links (Linktree)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <div class="container">
+        <div>&copy; Copyright <strong>Best Home Plus Interior Decoration L.L.C</strong>. All Rights Reserved</div>
+        <div class="social">
+          <a href="https://www.instagram.com/besthomeplusdecor/" aria-label="Instagram" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a>
+          <a href="http://facebook.com/besthomep" aria-label="Facebook" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a>
+          <a href="http://t.me/BestHomePlus" aria-label="Telegram" target="_blank" rel="noopener"><i class="bi bi-telegram"></i></a>
+          <a href="https://wa.me/971566616168" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/971566616168" aria-label="Chat with us on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  <a href="#hero" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+  <a class="whatsapp-float" href="https://wa.me/971566616168" aria-label="Chat with us on WhatsApp"><i class="bi bi-whatsapp"></i></a>
 
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/js/profile.js"></script>
+  <script src="assets/js/site.js"></script>
 </body>
 
 </html>
