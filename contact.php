@@ -21,14 +21,20 @@ try {
   $mail->Port = 587; // TCP Port To Connect
 
   // Get Form Data For The Meeting Form
-  $name = $_POST['name'];
-  $email = $_POST['email'];
-  $subject = "BestHomePlus - " . $_POST['subject'];
-  $message = $_POST['message'];
+  // Clean the form data so nothing typed in the form can run as code in the email
+  $clean = function ($v) { return htmlspecialchars(trim((string)$v), ENT_QUOTES, 'UTF-8'); };
+  $name = $clean($_POST['name'] ?? '');
+  $email = $clean($_POST['email'] ?? '');
+  $subject = "BestHomePlus - " . str_replace(array("\r", "\n"), ' ', $clean($_POST['subject'] ?? ''));
+  $message = nl2br($clean($_POST['message'] ?? ''));
 
   //Recipients
   $mail->setFrom('abd.alrahman.olabi@gmail.com', $name);
   $mail->addAddress('abd.alrahman.olabi@gmail.com'); // Add a Recipient
+  // Pressing Reply in the inbox answers the visitor directly
+  if (filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL)) {
+    $mail->addReplyTo($_POST['email'], $name);
+  }
 
   // Content
   $mail->isHTML(true); // Set Email Format To HTML
