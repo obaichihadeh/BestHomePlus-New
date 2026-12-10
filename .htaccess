@@ -22,6 +22,7 @@ RewriteRule ^Ar/contact\.php$ %{ENV:BASE}contact.php [NC,R=307,L]
 
 # The mail library is used by contact.php only; nobody should open it in a browser
 RewriteRule ^PHPMailer/ - [F,L]
+RewriteRule ^mail-config(\.example)?\.php$ - [F,L]
 
 # Clean addresses: /GetOffer serves GetOffer.html
 RewriteCond %{REQUEST_FILENAME} !-f

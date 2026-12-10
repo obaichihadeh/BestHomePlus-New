@@ -16,7 +16,9 @@ try {
   $mail->Host = 'smtp.gmail.com'; // Namecheap SMTP Server
   $mail->SMTPAuth = true; // Enable SMTP Authentication
   $mail->Username = 'abd.alrahman.olabi@gmail.com'; // SMTP Username
-  $mail->Password = '*************'; // SMTP Password
+  // The real password lives only on the server, in mail-config.php (never on GitHub)
+  $config = is_file(__DIR__ . '/mail-config.php') ? require __DIR__ . '/mail-config.php' : array();
+  $mail->Password = $config['password'] ?? ''; // SMTP Password
   $mail->SMTPSecure = 'tls'; // Enable TLS Encryption, `ssl` Also Accepted
   $mail->Port = 587; // TCP Port To Connect
 
