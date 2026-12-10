@@ -32,7 +32,7 @@ try {
 
   //Recipients
   $mail->setFrom('abd.alrahman.olabi@gmail.com', $name);
-  $mail->addAddress('abd.alrahman.olabi@gmail.com'); // Add a Recipient
+  $mail->addAddress('info@besthomeplus.net'); // Enquiries go to the company inbox
   // Pressing Reply in the inbox answers the visitor directly
   if (filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL)) {
     $mail->addReplyTo($_POST['email'], $name);
