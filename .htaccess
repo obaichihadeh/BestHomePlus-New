@@ -1,4 +1,50 @@
-RewriteEngine On
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^([^\.]+)$ $1.html [NC,L]
+# ---------- Best Home Plus website server settings ----------
+Options -Indexes
 DirectoryIndex Home.html
+RewriteEngine On
+
+# Always use the secure address https://www.besthomeplus.net (skipped on a laptop preview)
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://www.besthomeplus.net%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^besthomeplus\.net$ [NC]
+RewriteRule ^ https://www.besthomeplus.net%{REQUEST_URI} [R=301,L]
+
+# Work out the site's base folder ("/" when live) so redirects work anywhere
+RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+RewriteRule ^(.*)$ - [E=BASE:%1]
+
+# Old pages from the previous site now point to the new home pages
+RewriteRule ^Ar/(CLassic-Kitchen|Classic-Walk-in|Farmhouse-Kitchen|Modern-Kitchen|Modern-Walk-in|Vanity)-Details(\.html)?$ %{ENV:BASE}Ar/ [NC,R=301,L]
+RewriteRule ^(CLassic-Kitchen|Classic-Walk-in|Farmhouse-Kitchen|Modern-Kitchen|Modern-Walk-in|Vanity)-Details(\.html)?$ %{ENV:BASE} [NC,R=301,L]
+RewriteRule ^Ar/contact\.php$ %{ENV:BASE}contact.php [NC,R=307,L]
+
+# The mail library is used by contact.php only; nobody should open it in a browser
+RewriteRule ^PHPMailer/ - [F,L]
+RewriteRule ^mail-config(\.example)?\.php$ - [F,L]
+
+# Clean addresses: /GetOffer serves GetOffer.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^\.]+)$ $1.html [NC,L]
+
+# Smaller downloads (compression)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# Let browsers keep files between visits
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType video/mp4 "access plus 6 months"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType application/pdf "access plus 7 days"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

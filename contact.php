@@ -11,24 +11,36 @@ require 'PHPMailer/src/Exception.php';
 $mail = new PHPMailer(true); // Passing `true` Enables Exceptions
 
 try {
-  //Server Settings
-  $mail->isSMTP(); // Set Mailer To Use SMTP
-  $mail->Host = 'smtp.gmail.com'; // Namecheap SMTP Server
-  $mail->SMTPAuth = true; // Enable SMTP Authentication
-  $mail->Username = 'abd.alrahman.olabi@gmail.com'; // SMTP Username
-  $mail->Password = '*************'; // SMTP Password
-  $mail->SMTPSecure = 'tls'; // Enable TLS Encryption, `ssl` Also Accepted
-  $mail->Port = 587; // TCP Port To Connect
+  // Server settings: the company mailbox on the website's own mail server.
+  // The password lives only on the server, in mail-config.php (never on GitHub).
+  $config = is_file(__DIR__ . '/mail-config.php') ? require __DIR__ . '/mail-config.php' : array();
+  $mailbox = 'info@besthomeplus.net';
+  $mail->isSMTP();
+  $mail->CharSet = 'UTF-8'; // Arabic names and messages arrive correctly
+  $mail->Host = $config['host'] ?? 'mail.besthomeplus.net';
+  $mail->SMTPAuth = true;
+  $mail->Username = $mailbox;
+  $mail->Password = $config['password'] ?? '';
+  $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS; // SSL on port 465
+  $mail->Port = (int)($config['port'] ?? 465);
 
   // Get Form Data For The Meeting Form
-  $name = $_POST['name'];
-  $email = $_POST['email'];
-  $subject = "BestHomePlus - " . $_POST['subject'];
-  $message = $_POST['message'];
+  // Clean the form data so nothing typed in the form can run as code in the email
+  $clean = function ($v) { return htmlspecialchars(trim((string)$v), ENT_QUOTES, 'UTF-8'); };
+  $name = $clean($_POST['name'] ?? '');
+  $email = $clean($_POST['email'] ?? '');
+  $subject = "BestHomePlus - " . str_replace(array("\r", "\n"), ' ', $clean($_POST['subject'] ?? ''));
+  $message = nl2br($clean($_POST['message'] ?? ''));
 
   //Recipients
-  $mail->setFrom('abd.alrahman.olabi@gmail.com', $name);
-  $mail->addAddress('abd.alrahman.olabi@gmail.com'); // Add a Recipient
+  // Sent from the company mailbox, showing the visitor's name, to the company inbox
+  $fromName = str_replace(array("\r", "\n"), ' ', trim((string)($_POST['name'] ?? '')));
+  $mail->setFrom($mailbox, $fromName !== '' ? $fromName . ' (website)' : 'BestHomePlus website');
+  $mail->addAddress($mailbox);
+  // Pressing Reply in the inbox answers the visitor directly
+  if (filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL)) {
+    $mail->addReplyTo($_POST['email'], $name);
+  }
 
   // Content
   $mail->isHTML(true); // Set Email Format To HTML
